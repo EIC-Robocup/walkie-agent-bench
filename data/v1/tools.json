@@ -1,0 +1,421 @@
+[
+ {
+  "type": "function",
+  "function": {
+   "name": "navigate",
+   "description": "Drive to a room, a location, or the 'instruction point' (where the GPSR operator waits).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "location": {
+      "type": "string",
+      "description": "Room, location, or 'instruction point'."
+     }
+    },
+    "required": [
+     "location"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "find_object",
+   "description": "Search for an object at the current place.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "object": {
+      "type": "string",
+      "description": "An object ('coke') or a singular category ('drink')."
+     }
+    },
+    "required": [
+     "object"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "find_person",
+   "description": "Search for a person at the current place.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "person": {
+      "type": "string",
+      "description": "Who: a name ('Charlie'), a gesture or pose (waving, raising_left_arm, raising_right_arm, pointing_left, pointing_right, sitting, standing, lying_down), clothing as color + singular garment ('blue t shirt'), or 'anyone' if not described."
+     }
+    },
+    "required": [
+     "person"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "pick",
+   "description": "Pick up an object at the current place.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "object": {
+      "type": "string",
+      "description": "An object ('coke') or a singular category ('drink')."
+     }
+    },
+    "required": [
+     "object"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "place",
+   "description": "Put the held object down on a location. Navigate there first.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "object": {
+      "type": "string",
+      "description": "An object ('coke') or a singular category ('drink')."
+     },
+     "location": {
+      "type": "string",
+      "description": "The location to put it on."
+     }
+    },
+    "required": [
+     "object",
+     "location"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "deliver",
+   "description": "Hand the held object to a person standing in front of the robot.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "object": {
+      "type": "string",
+      "description": "An object ('coke') or a singular category ('drink')."
+     },
+     "recipient": {
+      "type": "string",
+      "description": "'me' for whoever gave the command, otherwise the same value as find_person."
+     }
+    },
+    "required": [
+     "object",
+     "recipient"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "follow",
+   "description": "Follow a person, optionally until a destination is reached.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "person": {
+      "type": "string",
+      "description": "Who: a name ('Charlie'), a gesture or pose (waving, raising_left_arm, raising_right_arm, pointing_left, pointing_right, sitting, standing, lying_down), clothing as color + singular garment ('blue t shirt'), or 'anyone' if not described."
+     },
+     "to_location": {
+      "type": "string",
+      "description": "Destination, only if the command names one."
+     }
+    },
+    "required": [
+     "person"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "guide",
+   "description": "Lead a person to a destination.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "person": {
+      "type": "string",
+      "description": "Who: a name ('Charlie'), a gesture or pose (waving, raising_left_arm, raising_right_arm, pointing_left, pointing_right, sitting, standing, lying_down), clothing as color + singular garment ('blue t shirt'), or 'anyone' if not described."
+     },
+     "to_location": {
+      "type": "string",
+      "description": "Destination room or location."
+     }
+    },
+    "required": [
+     "person",
+     "to_location"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "count_objects",
+   "description": "Count the objects of a category at the current place.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "category": {
+      "type": "string",
+      "description": "Singular category ('drink')."
+     }
+    },
+    "required": [
+     "category"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "count_people",
+   "description": "Count the people matching a description at the current place.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "person": {
+      "type": "string",
+      "description": "Who: a name ('Charlie'), a gesture or pose (waving, raising_left_arm, raising_right_arm, pointing_left, pointing_right, sitting, standing, lying_down), clothing as color + singular garment ('blue t shirt'), or 'anyone' if not described."
+     }
+    },
+    "required": [
+     "person"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_person_info",
+   "description": "Find out something about the person just found.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "info": {
+      "type": "string",
+      "description": "What to find out.",
+      "enum": [
+       "name",
+       "pose",
+       "gesture"
+      ]
+     }
+    },
+    "required": [
+     "info"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "get_object_property",
+   "description": "Find the object that is the biggest, heaviest, ... at the current place.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "property": {
+      "type": "string",
+      "description": "Property to compare. 'largest' is 'biggest'.",
+      "enum": [
+       "biggest",
+       "smallest",
+       "heaviest",
+       "lightest",
+       "thinnest"
+      ]
+     },
+     "category": {
+      "type": "string",
+      "description": "Singular category to compare within, or 'object' for all objects."
+     }
+    },
+    "required": [
+     "property",
+     "category"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "say",
+   "description": "Say something to the person in front of the robot.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "topic": {
+      "type": "string",
+      "description": "What to say. about_yourself: something about the robot itself; time: the current time; today: what day is today; tomorrow: what day is tomorrow; team_name: the name of the robot's team; team_country: the country of the robot's team; team_affiliation: the affiliation of the robot's team; day_of_week: the day of the week; day_of_month: the day of the month; result: the answer just found by count_*, get_person_info or get_object_property",
+      "enum": [
+       "about_yourself",
+       "time",
+       "today",
+       "tomorrow",
+       "team_name",
+       "team_country",
+       "team_affiliation",
+       "day_of_week",
+       "day_of_month",
+       "result"
+      ]
+     }
+    },
+    "required": [
+     "topic"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "greet",
+   "description": "Greet a person that was just found (or 'guest' at the exit door).",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "person": {
+      "type": "string",
+      "description": "Who: a name ('Charlie'), a gesture or pose (waving, raising_left_arm, raising_right_arm, pointing_left, pointing_right, sitting, standing, lying_down), clothing as color + singular garment ('blue t shirt'), or 'anyone' if not described."
+     }
+    },
+    "required": [
+     "person"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "throw_in_trash",
+   "description": "Throw the held object into a trash bin. Drives to the nearest bin by itself.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "object": {
+      "type": "string",
+      "description": "An object ('coke') or a singular category ('drink')."
+     }
+    },
+    "required": [
+     "object"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "report_problem",
+   "description": "Finals: state out loud the household problem the robot is looking at.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "problem": {
+      "type": "string",
+      "description": "Problem type.",
+      "enum": [
+       "trash",
+       "misplaced_object",
+       "person_request",
+       "laundry_basket",
+       "open_dishwasher"
+      ]
+     },
+     "object": {
+      "type": "string",
+      "description": "The object, only for trash and misplaced_object."
+     }
+    },
+    "required": [
+     "problem"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "open_door",
+   "description": "Open a door at the current place.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "door": {
+      "type": "string",
+      "description": "The door, e.g. 'exit'."
+     }
+    },
+    "required": [
+     "door"
+    ],
+    "additionalProperties": false
+   }
+  }
+ },
+ {
+  "type": "function",
+  "function": {
+   "name": "close_appliance",
+   "description": "Close the door of an appliance at the current place.",
+   "parameters": {
+    "type": "object",
+    "properties": {
+     "appliance": {
+      "type": "string",
+      "description": "The appliance, e.g. 'dishwasher'."
+     }
+    },
+    "required": [
+     "appliance"
+    ],
+    "additionalProperties": false
+   }
+  }
+ }
+]

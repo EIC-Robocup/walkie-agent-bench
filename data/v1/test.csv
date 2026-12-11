@@ -1,0 +1,748 @@
+id,task,arena,input
+test_00000,gpsr,bangkok_home,find a rambutan in the kitchen then fetch it and place it on the spirit shelf
+test_00001,finals,bangkok_home,"1. You meet a person at the tv cabinet who needs help: ""okay so if you have a moment make your way over to to the bed afterwards see if you can spot a fruit next collect it and once that is like done set it down on the washing machine""
+2. You see the laundry basket standing by the bed."
+test_00002,gpsr,bangkok_home,"Hey robot, proceed to the kitchen, next there should be a seasoning, find it and once that is done relocate it to the tea table."
+test_00003,gpsr,incheon2026,"Alright, check the living room for the one on their feet, afterwards stay behind them wherever they go, thank you."
+test_00004,gpsr,germanopen2026,"Make your way over to the utility room, next get hold of Emily, next walk them to the dresser."
+test_00005,finals,incheon2026,"1. You meet a person at the tv stand who needs help: ""okay so alright the one dressed in a white blouse at the laundry table needs to get to the the living room show them the way thank you"""
+test_00006,finals,bangkok_home,"1. There is a visitor outside the exit door. After your welcome they say: ""Alright, proceed to the bedroom, afterwards see if you can spot the one holding up their left arm, afterwards walk after them until the writing desk, thank you.""
+2. You see the palm sugar sitting on the kitchen island."
+test_00007,gpsr,incheon2026,"Retrieve a dish, which you will find on the shelf, next I want it handed to me."
+test_00008,finals,salvador2025,"1. On the tv stand you spot a coke that should be stored elsewhere.
+2. In the bedroom, somebody dropped a polish on the floor."
+test_00009,gpsr,template2026,"If you have a moment, in the bathroom, locate the one waving their hand, next walk after them."
+test_00010,finals,incheon2026,"1. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""Alright, check the living room for a grey shirt, afterwards get hold of it; then pass it to the one on their feet, who is in the laundry, thank you.""
+2. On the bedside table you spot a knife that should be stored elsewhere.
+3. You notice a cup lying on the ground in the bedroom."
+test_00011,gpsr,bangkok_home,"Alright, out of everything on the fridge, I want to know the thinnest item, thank you."
+test_00012,gpsr,template2026,"Hey robot, at the dishwasher you'll see the one dressed in an orange coat, walk them to the office."
+test_00013,gpsr,bangkok_home,alright walk over to the bedside table afterwards um get um hold of tawan afterwards stay behind them until you reach the kitchen island thank you
+test_00014,gpsr,germanopen2026,in the living room approach the one whose hand points right and share which um institution your team belongs to to
+test_00015,finals,incheon2026,"1. There is a visitor outside the exit door. After your welcome they say: ""Hey robot, in the bedroom, approach the person showing to the left with a finger and share the day of the week we are on.""
+2. You notice a knife lying on the ground in the bedroom.
+3. On the dinner table you spot a toothpaste that should be stored elsewhere."
+test_00016,gpsr,bangkok_home,"If you have a moment, in the balcony, give a warm greeting to the one dressed in an orange jacket and once that is done stay behind them wherever they go."
+test_00017,finals,incheon2026,"1. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""okay so hey robot make your way over to to the kitchen and once that is done there should be okay so a hand towel find it and once that is done collect it and once that is done get rid of it in the trash""
+2. You meet a person at the bed who needs help: ""er if you have a moment in the the kitchen like give a warm greeting to jewels afterwards walk after them""
+3. You see the pepsi sitting on the dishwasher."
+test_00018,gpsr,bangkok_home,"The person at the wardrobe wants to know the pose of the person at the kitchen island, find out and tell them."
+test_00019,gpsr,incheon2026,say your teams name to the person pointing to the left in the bedroom
+test_00020,gpsr,bangkok_home,"If you have a moment, in the kitchen, give a warm greeting to Suda, afterwards stay behind them until you reach the dishwasher."
+test_00021,finals,bangkok_home,1. You see the fish sauce sitting on the bed.
+test_00022,gpsr,template2026,okay so proceed to the office then see if you can spot angel um and once that is done stay behind them until you reach the bedside table
+test_00023,gpsr,bangkok_home,grasp a chili paste from the bookcase and deliver it to me
+test_00024,gpsr,incheon2026,Compare the things on the sofa and report the largest one.
+test_00025,finals,bangkok_home,1. You see the dishwasher with its door wide open.
+test_00026,finals,bangkok_home,"1. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""There should be a toiletry on the rice cooker shelf, get it and once that is done come back to me with it."""
+test_00027,gpsr,germanopen2026,Check the corridor and report how many people are pointing right.
+test_00028,gpsr,bangkok_home,"Make your way over to the bed, next see if you can spot a ruler and once that is done relocate it to the rice cooker shelf."
+test_00029,gpsr,incheon2026,like on the tv stand what's the smallest cleaning supply okay so
+test_00030,gpsr,salvador2025,"Out of every drink on the bedside table, I want to know the biggest."
+test_00031,gpsr,germanopen2026,"Alright, the one whose hand points right in the bedroom is asking for a cleaning supply, take one from the dining table, thank you."
+test_00032,gpsr,template2026,"In the office there is an orange, find it, next relocate it to the bedside table."
+test_00033,finals,bangkok_home,"1. You see the marker pen sitting on the spirit shelf.
+2. Someone at the spirit shelf puts a hand up and asks you: ""Start at the bookcase; then see if you can spot a stationery item; then get hold of it, next in the bedroom, hand it over to the one whose hand points left.""
+3. Nobody closed the dishwasher."
+test_00034,gpsr,bangkok_home,like okay so on the sink what's the biggest snack
+test_00035,gpsr,germanopen2026,uh if you have a moment walk over to the corridor and once that is done see if you can spot the one on their feet afterwards walk them to the coat hanger
+test_00036,gpsr,bangkok_home,er in the study room how many er people do you see wearing yellow jackets
+test_00037,gpsr,bangkok_home,"If you have a moment, I'd like a plate, there is one on the tv cabinet."
+test_00038,gpsr,incheon2026,"If you have a moment, in the living room, approach the person who waves at you and share your team's affiliation."
+test_00039,gpsr,germanopen2026,"If you have a moment, I'd like a plate, there is one on the arm chair."
+test_00040,finals,salvador2025,"1. Nobody closed the dishwasher.
+2. You notice a tuna lying on the ground in the kitchen."
+test_00041,gpsr,bangkok_home,uh if you have a moment get to know beam at the exit afterwards locate them okay so in the study room
+test_00042,gpsr,bangkok_home,okay so hey robot in the the kitchen get hold of tawan then share your team's affiliation with them okay so
+test_00043,gpsr,salvador2025,tell the pose of the person at the refrigerator to the person at the desk
+test_00044,gpsr,salvador2025,"On the refrigerator, what's the thinnest cleaning supply?"
+test_00045,gpsr,bangkok_home,"Hey robot, out of every stationery item on the spirit shelf, I want to know the largest."
+test_00046,gpsr,incheon2026,look for a black shirt in the laundry then take it and give it to the lying person in the kitchen
+test_00047,gpsr,bangkok_home,uh if you have a moment the person whose right arm is raised in the the bedroom wants to know some facts about yourself go tell them
+test_00048,gpsr,bangkok_home,"There is someone at the entrance, the person who has lain down, follow them."
+test_00049,gpsr,template2026,"Hey robot, the person showing to the right with a finger in the office wants to know what the clock says, go tell them."
+test_00050,gpsr,germanopen2026,Make your way over to the shelf and once that is done see if you can spot Amelia; then share the team name you compete under with them.
+test_00051,gpsr,germanopen2026,"If you have a moment, walk over to the bedroom and once that is done see if you can spot the person who has lain down, afterwards stay behind them until you reach the drawer."
+test_00052,gpsr,bangkok_home,salute Ploy in the study room and take them to the washing machine
+test_00053,gpsr,incheon2026,um proceed to the refrigerator then see if you can spot the the person who waves at you and once that is done stay behind them until you reach the bed
+test_00054,finals,template2026,"1. In the living room, somebody dropped a knife on the floor.
+2. You see the dishwasher with its door wide open.
+3. You meet a person at the side tables who needs help: ""If you have a moment, hand me a soccer ball, it is over on the bedside table."""
+test_00055,finals,incheon2026,1. You notice a grey shirt lying on the ground in the laundry.
+test_00056,gpsr,bangkok_home,"Alright, a mango is on the rice cooker shelf, I want it here with me, thank you."
+test_00057,gpsr,salvador2025,"Hey robot, in the living room, give a warm greeting to Carlos and once that is done bring them along to the bedroom."
+test_00058,finals,incheon2026,"1. Someone at the kitchen trash bin puts a hand up and asks you: ""Hey robot, I'd love a fruit, there should be one somewhere in the bedroom.""
+2. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""Hey robot, in the living room, approach the one whose hand points right and share what day we have today.""
+3. On the cooking table you spot a seaweed that should be stored elsewhere."
+test_00059,finals,incheon2026,"1. Someone at the cooking table puts a hand up and asks you: ""Proceed to the coffee table and once that is done get hold of the seated person, next stay behind them wherever they go."""
+test_00060,finals,germanopen2026,"1. You notice a soap lying on the ground in the corridor.
+2. You meet a person at the bed who needs help: ""In the utility room, get hold of Mia, next walk them to the garbage bin.""
+3. You see the laundry basket standing by the desk."
+test_00061,finals,salvador2025,"1. On the bedside table you spot a bowl that should be stored elsewhere.
+2. Someone at the waste basket puts a hand up and asks you: ""grasp a gum balls from the desk and deliver it to me""
+3. In the kitchen, somebody dropped an oats on the floor."
+test_00062,gpsr,template2026,tell me how many people in the kitchen are wearing white t shirts
+test_00063,finals,incheon2026,"1. You meet a person at the bed who needs help: ""Hey robot, in the laundry, locate the one on their feet; then walk them to the bedroom."""
+test_00064,gpsr,bangkok_home,"Walk over to the sofa, afterwards see if you can spot the person whose left arm is raised; then share what day we have today with them."
+test_00065,gpsr,bangkok_home,"If you have a moment, proceed to the kitchen, afterwards there should be a tissue box, find it, afterwards get hold of it, next in the kitchen, hand it over to the person who waves at you."
+test_00066,gpsr,salvador2025,okay so would you mind getting me a cloth off the side table
+test_00067,gpsr,germanopen2026,get a toothpaste from the tv stand and deliver it to the lying person in the living room
+test_00068,gpsr,salvador2025,er alright walk over to the bedroom and once that is done see if you can spot the the one who has taken a seat next bring them along to the office thank you
+test_00069,finals,bangkok_home,"1. On the rice cooker shelf you spot a bowl that should be stored elsewhere.
+2. There is a visitor outside the exit door. After your welcome they say: ""find a waving person in the bedroom and follow them"""
+test_00070,gpsr,germanopen2026,"I'd like a potato, there is one on the sink."
+test_00071,gpsr,bangkok_home,"I'd love a soy milk, there is one on the rice cooker shelf."
+test_00072,gpsr,salvador2025,"Out of everything on the cabinet, I want to know the smallest item."
+test_00073,gpsr,incheon2026,tell me how many people in the bedroom are wearing red t shirts
+test_00074,gpsr,bangkok_home,navigate to the balcony then meet Mint and follow them to the study room
+test_00075,finals,incheon2026,"1. Someone at the laundry trash bin puts a hand up and asks you: ""if you uh have a moment start at the living room then get hold of charlie next walk them to the kitchen""
+2. You notice a toothpaste lying on the ground in the laundry.
+3. You see the plate sitting on the sofa."
+test_00076,finals,template2026,1. You notice an orange lying on the ground in the bathroom.
+test_00077,finals,bangkok_home,1. You see the shrimp chips sitting on the bed.
+test_00078,gpsr,bangkok_home,tell me how many seasonings there are on the writing desk
+test_00079,finals,bangkok_home,"1. On the writing desk you spot a chili paste that should be stored elsewhere.
+2. You meet a person at the washing machine who needs help: ""In the living room there is a soy milk, find it and once that is done relocate it to the garden table.""
+3. You notice a bowl lying on the ground in the living room."
+test_00080,finals,template2026,"1. In the bedroom, somebody dropped a cola on the floor."
+test_00081,gpsr,bangkok_home,tell me how many stationery items there are on the kitchen island
+test_00082,finals,template2026,"1. Someone at the bed puts a hand up and asks you: ""uh on the shelf what's okay so the smallest fruit""
+2. You see the lemon sitting on the kitchen table."
+test_00083,gpsr,incheon2026,"Robin is in the bedroom, go say hello and once that is done walk after them."
+test_00084,gpsr,bangkok_home,er hey robot the person who has a blue shirt on is in in the kitchen go say hello next walk after them until the balcony
+test_00085,gpsr,bangkok_home,"If you have a moment, I want to know the number of drinks on the fridge."
+test_00086,finals,salvador2025,"1. You meet a person at the trash bin who needs help: ""i want to to know like the number of people pointing left in the living room"""
+test_00087,gpsr,salvador2025,"Hey robot, check the tv stand and report how many foods you see."
+test_00088,finals,salvador2025,"1. You meet a person at the sofa who needs help: ""If you have a moment, there is someone in the office, the one who has taken a seat, follow them.""
+2. You see the coke sitting on the shelf.
+3. Nobody closed the dishwasher."
+test_00089,gpsr,template2026,locate a cleaning supply in the office then get it and bring it to me
+test_00090,finals,salvador2025,1. On the kitchen table you spot a chocolate bar that should be stored elsewhere.
+test_00091,gpsr,germanopen2026,tell the pose of the person at the fridge to the person at the cabinet
+test_00092,finals,template2026,"1. You meet a person at the storage rack who needs help: ""lead the waving person from the cabinet to the sink"""
+test_00093,gpsr,germanopen2026,check the utility room for samuel and and once that is done okay so mention the day of the week we are on um to them
+test_00094,gpsr,germanopen2026,I want to know the number of toiletries on the kitchen counter.
+test_00095,gpsr,template2026,meet Charlie in the bedroom and follow them
+test_00096,finals,incheon2026,1. The laundry basket has been forgotten at the cooking table.
+test_00097,gpsr,template2026,"Walk over to the potted plant, next see if you can spot Axel, afterwards stay behind them wherever they go."
+test_00098,gpsr,bangkok_home,"If you have a moment, proceed to the balcony and once that is done see if you can spot Malee, next walk after them until the exit."
+test_00099,gpsr,incheon2026,navigate to the kitchen trash bin then meet Adel and follow them
+test_00100,finals,bangkok_home,1. You see the pomelo sitting on the fridge.
+test_00101,finals,template2026,"1. Someone at the potted plant puts a hand up and asks you: ""okay so alright start at the bed next see if you can spot a fruit and once that is done relocate it to the cabinet thank you""
+2. On the bed you spot a bowl that should be stored elsewhere."
+test_00102,gpsr,salvador2025,"Hey robot, I want to know the number of people pointing right in the bedroom."
+test_00103,gpsr,incheon2026,"Hey robot, in the living room there is a fabric, find it, afterwards collect it, next set it down on the dishwasher."
+test_00104,finals,bangkok_home,"1. There is a visitor outside the exit door. After your welcome they say: ""If you have a moment, someone is in the kitchen, I'd like to know their pose."""
+test_00105,gpsr,bangkok_home,"Hey robot, I'd love a snack, there should be one somewhere in the study room."
+test_00106,finals,bangkok_home,"1. On the bedside table you spot a mug that should be stored elsewhere.
+2. Someone at the fridge puts a hand up and asks you: ""go to the entrance then look for a toiletry and take it and put it on the sink""
+3. You notice a mug lying on the ground in the kitchen."
+test_00107,finals,bangkok_home,1. The laundry basket has been forgotten at the sink.
+test_00108,gpsr,salvador2025,"Somewhere in the bedroom is the person whose right arm is raised, find them; then mention the team name you compete under to them."
+test_00109,gpsr,incheon2026,if you have a moment paris okay so is in in the laundry and would like a cleaning supply from the okay so bed
+test_00110,gpsr,bangkok_home,"Start at the wardrobe and once that is done there should be a thai tea, find it, next relocate it to the bookcase."
+test_00111,gpsr,bangkok_home,"Alright, pick Beam up at the bookcase and walk them to the kitchen, thank you."
+test_00112,gpsr,incheon2026,"If you have a moment, starting from the kitchen trash bin, stay behind Robin until you reach the living room."
+test_00113,gpsr,bangkok_home,Pick Krit up at the writing desk and walk them to the fridge.
+test_00114,gpsr,salvador2025,like alright the one dressed in an orange jacket at the side table needs to get to the bedroom show er them the way thank you
+test_00115,gpsr,bangkok_home,"Hey robot, Beam is in the bedroom and would like a snack from the writing desk."
+test_00116,gpsr,salvador2025,"Alright, Patricia is in the office, go say hello, afterwards stay behind them until you reach the sink, thank you."
+test_00117,finals,bangkok_home,"1. Someone at the rice cooker shelf puts a hand up and asks you: ""Start at the wardrobe, afterwards get hold of the one waving their hand and once that is done walk after them until the shoe rack."""
+test_00118,finals,salvador2025,"1. In the office, somebody dropped a tuna on the floor.
+2. You meet a person at the bar who needs help: ""greet Antonia in the kitchen and take them to the bed"""
+test_00119,finals,incheon2026,"1. Nobody closed the dishwasher.
+2. You see the apple sitting on the bed.
+3. There is a visitor outside the exit door. After your welcome they say: ""If you have a moment, start at the kitchen; then see if you can spot Angel; then walk them to the laundry."""
+test_00120,finals,incheon2026,"1. On the laundry trash bin you spot a toothpaste that should be stored elsewhere.
+2. You notice a fork lying on the ground in the laundry.
+3. Nobody closed the dishwasher."
+test_00121,gpsr,incheon2026,"Out of every fruit on the tv stand, I want to know the lightest."
+test_00122,gpsr,incheon2026,like if you have a moment start at the sofa and once that is done there should be a toy find it next get hold of um it then come back to me me with it
+test_00123,gpsr,salvador2025,er um alright in the office give a warm greeting to to ana next share what day we have today with them thank you
+test_00124,gpsr,template2026,"Hey robot, at the tv stand, look for the seated person and stay behind them wherever they go."
+test_00125,finals,germanopen2026,"1. On the couch table you spot a potato that should be stored elsewhere.
+2. You meet a person at the drawer who needs help: ""The person whose right arm is raised in the corridor wants to know the day of the week we are on, go tell them.""
+3. You notice an instant noodles lying on the ground in the corridor."
+test_00126,gpsr,salvador2025,tell me what is the biggest food on the refrigerator
+test_00127,gpsr,template2026,"Alright, Angel is in the bathroom and would like a peach from the bedside table, thank you."
+test_00128,gpsr,incheon2026,meet Charlie in the kitchen and escort them to the shelf
+test_00129,gpsr,incheon2026,"If you have a moment, somewhere in the living room is the person whose left arm is raised, find them and once that is done mention the day of the month we are on to them."
+test_00130,gpsr,salvador2025,er in the office approach the one holding up there right arm and share some facts about yourself
+test_00131,gpsr,incheon2026,okay so hey robot compare the things on the the sofa and report the biggest one
+test_00132,gpsr,bangkok_home,um in the kitchen approach the one holding up there right arm and and share the country your team comes from
+test_00133,gpsr,incheon2026,"Hey robot, in the bedroom, get hold of Charlie, afterwards walk after them until the living room."
+test_00134,gpsr,template2026,um okay so hey robot make your way over to the chairs and once that is done see if you can spot the person whose right arm is raised and once that is done walk after them until the the dishwasher
+test_00135,gpsr,incheon2026,like alright we no longer need a cleaning supply that is on the bed dispose of it thank you
+test_00136,gpsr,incheon2026,"Alright, check the laundry for a red bellpepper; then relocate it to the cooking table, thank you."
+test_00137,gpsr,bangkok_home,okay so like a pomelo is on the bed i want it here with me
+test_00138,gpsr,incheon2026,"Hand me a spoon, it is over on the coffee table."
+test_00139,gpsr,germanopen2026,alright the one dressed in a white t shirt at er the desk needs to get to the couch table show them the the way thank you
+test_00140,finals,germanopen2026,1. You notice a cookies lying on the ground in the utility room.
+test_00141,finals,incheon2026,"1. You notice an apple lying on the ground in the laundry.
+2. On the laundry trash bin you spot a plate that should be stored elsewhere."
+test_00142,finals,germanopen2026,"1. You notice a tomato soup lying on the ground in the bedroom.
+2. You meet a person at the cabinet who needs help: ""Alright, check on the person at the cabinet and report back their name, thank you."""
+test_00143,gpsr,germanopen2026,tell me what is the biggest object on the nightstand
+test_00144,finals,germanopen2026,1. Nobody closed the dishwasher.
+test_00145,finals,germanopen2026,"1. You see the dishwasher with its door wide open.
+2. Someone at the washing machine puts a hand up and asks you: ""follow Mia from the dishwasher to the utility room"""
+test_00146,finals,germanopen2026,"1. Someone at the fridge puts a hand up and asks you: ""in um the kitchen get hold of charlotte afterwards bring them along to uh the utility room"""
+test_00147,finals,bangkok_home,"1. Someone at the bed puts a hand up and asks you: ""Hey robot, make your way over to the garden table, afterwards there should be a stationery item, find it, afterwards collect it, next come back to me with it.""
+2. You see the dishwasher with its door wide open."
+test_00148,gpsr,salvador2025,"If you have a moment, the one dressed in a red blouse is in the bedroom, go say hello, next walk after them."
+test_00149,gpsr,germanopen2026,Collect a snack from the couch table and once that is done dispose of it.
+test_00150,gpsr,germanopen2026,"Harry is in the utility room, find them and once that is done walk after them."
+test_00151,gpsr,salvador2025,Make your way over to the kitchen and once that is done get hold of the one who is lying flat and once that is done walk after them.
+test_00152,gpsr,bangkok_home,"Alright, the person whose left arm is raised at the wardrobe needs to get to the kitchen, show them the way, thank you."
+test_00153,finals,bangkok_home,"1. In the kitchen, somebody dropped a mug on the floor."
+test_00154,gpsr,bangkok_home,Check on the person at the shoe rack and report back their name.
+test_00155,finals,incheon2026,"1. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""like alright in the laundry there is a drink find it then get hold of it then in the kitchen hand it over to the one who is lying flat thank you""
+2. Someone at the coat rack puts a hand up and asks you: ""in the the bedroom locate the person whose left like arm is raised uh afterwards mention your team's affiliation to them"""
+test_00156,gpsr,incheon2026,like walk over to to the dinner table and once that is done there should be a plate find it next get hold of it afterwards in the living room hand it over to the person whose left arm is raised
+test_00157,gpsr,template2026,"In the office, give a warm greeting to Charlie; then stay behind them until you reach the kitchen."
+test_00158,gpsr,germanopen2026,"Hey robot, the one on their feet in the bedroom is asking for a snack, take one from the bed."
+test_00159,gpsr,incheon2026,um alright starting from the kitchen trash bin stay behind morgan until you reach the laundry um thank you
+test_00160,gpsr,incheon2026,navigate to the bedside table then meet Adel and follow them
+test_00161,finals,salvador2025,"1. You notice a coffee lying on the ground in the office.
+2. You meet a person at the sofa who needs help: ""meet Antonia in the kitchen and follow them"""
+test_00162,finals,bangkok_home,"1. You see the chili paste sitting on the tv cabinet.
+2. You meet a person at the bedside table who needs help: ""Collect a fish sauce from the kitchen island and once that is done in the bedroom, hand it over to Malee.""
+3. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""Alright, compare the things on the tea table and report the heaviest one, thank you."""
+test_00163,finals,bangkok_home,"1. In the balcony, somebody dropped a tissue box on the floor.
+2. You meet a person at the sofa who needs help: ""um in in the balcony give a warm greeting to the one dressed in a gray sweater then walk after them until the bed""
+3. On the sofa you spot a stapler that should be stored elsewhere."
+test_00164,finals,incheon2026,"1. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""go to the refrigerator then meet Paris and follow them"""
+test_00165,gpsr,incheon2026,"Alright, Jules is in the kitchen, find them; then stay behind them until you reach the laundry trash bin, thank you."
+test_00166,gpsr,bangkok_home,"If you have a moment, transfer a dish from the sink over to the bed."
+test_00167,gpsr,bangkok_home,"Alright, walk over to the shoe rack, afterwards there should be a tissue box, find it, next get hold of it, next I want it handed to me, thank you."
+test_00168,gpsr,germanopen2026,"Hey robot, at the bar you'll see the one waving their hand, walk them to the bedroom."
+test_00169,gpsr,germanopen2026,follow the sitting person in the kitchen
+test_00170,gpsr,bangkok_home,look for a notebook in the living room then fetch it and place it on the rice cooker shelf
+test_00171,gpsr,salvador2025,"Alright, in the office, give a warm greeting to Antonio, afterwards stay behind them wherever they go, thank you."
+test_00172,gpsr,template2026,"Alright, check the living room and report how many people are wearing yellow shirts, thank you."
+test_00173,gpsr,bangkok_home,hey robot okay so walk over to the garden table and once that is done get hold of tawan and once that is done walk them to the the study room
+test_00174,gpsr,salvador2025,"Alright, a corn flour is on the cabinet, I want it here with me, thank you."
+test_00175,finals,template2026,"1. In the living room, somebody dropped a fork on the floor.
+2. Someone at the kitchen table puts a hand up and asks you: ""uh a dice is uh on the dishwasher i want it here with me"""
+test_00176,finals,template2026,"1. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""okay so if you have a moment check the living room for charlie next bring them along to the office""
+2. On the kitchen table you spot a pear that should be stored elsewhere."
+test_00177,gpsr,template2026,start uh at the the bedroom afterwards get hold of adel and um once that is done walk them to the kitchen
+test_00178,gpsr,germanopen2026,"Make your way over to the utility room, next get hold of Harry, next walk after them until the corridor."
+test_00179,gpsr,bangkok_home,"Hey robot, somewhere in the balcony is the one on their feet, find them; then walk them to the study room."
+test_00180,finals,bangkok_home,"1. You see the notebook sitting on the fridge.
+2. There is a visitor outside the exit door. After your welcome they say: ""er if you have a moment in the study room approach the person showing to uh the left with a finger and share the current day of the month""
+3. You meet a person at the washing machine who needs help: ""um there is someone in the kitchen the the person okay so who is standing up follow them"""
+test_00181,gpsr,germanopen2026,uh um hey robot make your way over to the the arm chair then see if you can spot the person showing to the right with a finger next walk after them until the kitchen
+test_00182,gpsr,bangkok_home,I want to know the number of dishes on the rice cooker shelf.
+test_00183,gpsr,incheon2026,walk over to the bed then get hold okay so of the person whose left arm is er raised afterwards walk after them
+test_00184,gpsr,salvador2025,"Walk over to the office, afterwards see if you can spot the one holding up their left arm, afterwards bring them along to the bedside table."
+test_00185,gpsr,incheon2026,say the day of the week to the person raising their right arm in the living room
+test_00186,gpsr,bangkok_home,"Hey robot, at the tea table you'll see the person who is standing up, walk them to the exit."
+test_00187,finals,template2026,"1. There is a visitor outside the exit door. After your welcome they say: ""If you have a moment, Morgan is in the bathroom, go say hello, afterwards bring them along to the bedroom."""
+test_00188,gpsr,salvador2025,okay so make your way over to the waste basket next get hold of the one whose hand um points left then bring them along to the sink
+test_00189,gpsr,incheon2026,tell me how many lying persons are in the laundry
+test_00190,finals,salvador2025,"1. You see the coke sitting on the kitchen table.
+2. Someone at the desk puts a hand up and asks you: ""Alright, walk over to the bedside table; then get hold of Francisca; then walk after them until the bar, thank you."""
+test_00191,gpsr,salvador2025,"Alright, proceed to the kitchen and once that is done see if you can spot a spoon; then relocate it to the tv stand, thank you."
+test_00192,gpsr,incheon2026,navigate to the washing machine then meet Axel and follow them to the laundry
+test_00193,finals,salvador2025,"1. You meet a person at the refrigerator who needs help: ""We no longer need a dish that is somewhere in the office, dispose of it.""
+2. On the shelf you spot a coffee that should be stored elsewhere."
+test_00194,gpsr,bangkok_home,hey robot the person whose right arm is raised in the study room wants to know your team's affiliation go tell them uh
+test_00195,gpsr,template2026,like um out of everything on the side tables i want to know the thinnest item
+test_00196,gpsr,salvador2025,er hey robot look at each drink on the shelf and report the smallest one
+test_00197,gpsr,incheon2026,greet Axel in the laundry and follow them
+test_00198,gpsr,salvador2025,"If you have a moment, Fernanda is in the living room, go say hello; then stay behind them wherever they go."
+test_00199,gpsr,salvador2025,take the person wearing an orange coat from the seats to the tv stand
+test_00200,finals,incheon2026,"1. In the laundry, somebody dropped a pringles on the floor."
+test_00201,finals,bangkok_home,"1. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""In the bedroom, approach the person whose left arm is raised and share what the clock says."""
+test_00202,gpsr,template2026,um hey robot look at the person at the dishwasher remember their gesture and report it to the person at the chairs
+test_00203,gpsr,salvador2025,"Alright, Adriana is in the living room, go say hello, next walk after them, thank you."
+test_00204,gpsr,incheon2026,"Out of everything on the laundry table, I want to know the smallest item."
+test_00205,gpsr,incheon2026,"Hey robot, make your way over to the bedside table, next see if you can spot a toy, afterwards get hold of it; then in the laundry, hand it over to the one who has taken a seat."
+test_00206,gpsr,incheon2026,locate a plate in the kitchen then take it and deliver it to the standing person in the bedroom
+test_00207,gpsr,germanopen2026,"If you have a moment, check the fridge and report how many cleaning supplies you see."
+test_00208,gpsr,template2026,"If you have a moment, I'd love a rubiks cube, there should be one somewhere in the living room."
+test_00209,gpsr,germanopen2026,introduce yourself to Amelia in the utility room and escort them to the bedroom
+test_00210,gpsr,incheon2026,hey robot er make your way over to the entrance then get hold of angel then share your team's affiliation with them
+test_00211,gpsr,germanopen2026,"In the utility room, get hold of James, afterwards bring them along to the kitchen."
+test_00212,gpsr,salvador2025,"Alright, I want to know the number of fruits on the side table, thank you."
+test_00213,finals,germanopen2026,"1. Someone at the drawer puts a hand up and asks you: ""Start at the arm chair, afterwards see if you can spot the person showing to the right with a finger; then mention what the clock says to them.""
+2. You notice a potato lying on the ground in the corridor."
+test_00214,finals,salvador2025,"1. You see the cheese snack sitting on the shelf.
+2. Someone at the microwave puts a hand up and asks you: ""go to the office then locate a snack and take it and give it to Antonio in the kitchen""
+3. Nobody closed the dishwasher."
+test_00215,gpsr,incheon2026,uh in in the kitchen approach the one holding up their right arm and share uh some facts about yourself
+test_00216,gpsr,bangkok_home,"If you have a moment, somewhere in the balcony is the one whose hand points right, find them; then walk after them."
+test_00217,gpsr,germanopen2026,"Alright, make your way over to the office chair; then see if you can spot the one who has taken a seat; then stay behind them wherever they go, thank you."
+test_00218,gpsr,template2026,tell me how many dishes there are on the cabinet
+test_00219,gpsr,incheon2026,tell the time to the person raising their right arm in the living room
+test_00220,finals,salvador2025,"1. On the bar you spot a polish that should be stored elsewhere.
+2. You notice a plate lying on the ground in the kitchen."
+test_00221,gpsr,bangkok_home,"If you have a moment, in the kitchen, give a warm greeting to Tawan and once that is done stay behind them until you reach the tea table."
+test_00222,gpsr,incheon2026,give me an apple from the bedside table
+test_00223,gpsr,template2026,"Hey robot, I'd love a milk, there should be one somewhere in the bedroom."
+test_00224,finals,germanopen2026,"1. In the kitchen, somebody dropped a cup on the floor."
+test_00225,gpsr,germanopen2026,in the corridor approach the one whose hand points left and share some like facts about yourself
+test_00226,finals,incheon2026,"1. You see the laundry basket standing by the bed.
+2. Nobody closed the dishwasher.
+3. You notice a rubiks cube lying on the ground in the laundry."
+test_00227,finals,bangkok_home,"1. Nobody closed the dishwasher.
+2. In the balcony, somebody dropped a shrimp chips on the floor.
+3. The laundry basket has been forgotten at the kitchen island."
+test_00228,gpsr,bangkok_home,find a rambutan in the balcony then grasp it and put it on the bedside table
+test_00229,gpsr,bangkok_home,"Hey robot, check on the person at the tv cabinet and report back their name."
+test_00230,finals,bangkok_home,"1. You meet a person at the fridge who needs help: ""a fruit on uh the washing machine should er go on the sofa instead please move it"""
+test_00231,gpsr,salvador2025,"Starting from the dishwasher, stay behind Francisco until you reach the kitchen."
+test_00232,gpsr,bangkok_home,tell the time to the person pointing to the left in the balcony
+test_00233,gpsr,template2026,"Alright, at the coatrack you'll see the person who has a white blouse on, walk them to the bookshelf, thank you."
+test_00234,gpsr,incheon2026,"Check the bedroom for Charlie, afterwards walk them to the kitchen."
+test_00235,finals,germanopen2026,"1. Someone at the fridge puts a hand up and asks you: ""tell the pose of the person at the coat hanger to the person at the arm chair"""
+test_00236,finals,germanopen2026,1. On the drawer you spot a bread that should be stored elsewhere.
+test_00237,gpsr,bangkok_home,like if you have a okay so moment the person who has a gray blouse on is in the the balcony go say hello and once that is done bring them along to the shoe rack
+test_00238,gpsr,germanopen2026,"If you have a moment, look at each cleaning supply on the kitchen counter and report the lightest one."
+test_00239,gpsr,incheon2026,okay so um hey robot at the counter you'll see the one dressed in a gray coat walk them to the the laundry
+test_00240,finals,template2026,"1. You meet a person at the lamp who needs help: ""Alright, in the kitchen, approach the one holding up their left arm and share the day of the week we are on, thank you.""
+2. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""I'd like a pear, there is one on the pantry."""
+test_00241,gpsr,incheon2026,"On the shelf, what's the thinnest toy?"
+test_00242,finals,salvador2025,"1. On the dishwasher you spot a ketchup that should be stored elsewhere.
+2. You meet a person at the dishwasher who needs help: ""start at the microwave afterwards get hold of ana and once that um is done stay behind them wherever like they go""
+3. You notice a lime lying on the ground in the office."
+test_00243,finals,bangkok_home,"1. Someone at the bed puts a hand up and asks you: ""er if you have a moment in the bedroom approach the person whose right arm is raised and share what day we have today"""
+test_00244,gpsr,bangkok_home,"Walk over to the wardrobe, afterwards get hold of Somchai, afterwards walk after them."
+test_00245,gpsr,incheon2026,um in in the laundry how many people do you see wearing orange shirts
+test_00246,gpsr,template2026,"If you have a moment, start at the office; then get hold of Simone and once that is done stay behind them until you reach the bedroom."
+test_00247,finals,salvador2025,"1. On the kitchen table you spot a pringles that should be stored elsewhere.
+2. Nobody closed the dishwasher."
+test_00248,gpsr,salvador2025,um hey robot see if you can spot a drink in the office afterwards get hold of it and once that is done in the the office hand it over to aline
+test_00249,gpsr,incheon2026,what's the the number of fruits sitting on like the washing machine er
+test_00250,gpsr,bangkok_home,tell me how many sitting persons are in the balcony
+test_00251,gpsr,incheon2026,"I'd love a food, there should be one somewhere in the living room."
+test_00252,gpsr,salvador2025,tell me how many cleaning supplies there are on the dishwasher
+test_00253,gpsr,salvador2025,Check the cabinet and report how many drinks you see.
+test_00254,finals,incheon2026,"1. Someone at the refrigerator puts a hand up and asks you: ""Hey robot, in the living room, look for the person showing to the left with a finger and stay behind them wherever they go."""
+test_00255,gpsr,germanopen2026,"Alright, at the dishwasher you'll see the one dressed in a blue t shirt, walk them to the corridor, thank you."
+test_00256,finals,incheon2026,"1. Someone at the laundry trash bin puts a hand up and asks you: ""alright somewhere in the laundry is er the person whose right arm is raised find them and and once that is done stay behind them wherever they er go thank you""
+2. In the kitchen, somebody dropped a lemon on the floor."
+test_00257,finals,bangkok_home,"1. You meet a person at the bookcase who needs help: ""take an oyster sauce from the rice cooker shelf and give it to Tawan in the study room"""
+test_00258,gpsr,salvador2025,hand me a coffee it is over uh on the bar
+test_00259,gpsr,germanopen2026,tell something about yourself to the person pointing to the left in the utility room
+test_00260,gpsr,template2026,like alright like robin is at the t v stand and needs to get to the kitchen show them the way thank you
+test_00261,finals,template2026,1. On the dishwasher you spot a plate that should be stored elsewhere.
+test_00262,gpsr,bangkok_home,"Hey robot, compare the things on the sofa and report the heaviest one."
+test_00263,finals,bangkok_home,"1. Someone at the sink puts a hand up and asks you: ""um if you have a moment i want to know the number of stationery items on the frige""
+2. On the bed you spot a fork that should be stored elsewhere."
+test_00264,finals,template2026,1. You see the cheezit sitting on the cabinet.
+test_00265,gpsr,incheon2026,"If you have a moment, see if you can spot a peach in the living room, next collect it; then I want it handed to me."
+test_00266,finals,bangkok_home,"1. On the bedside table you spot a guava that should be stored elsewhere.
+2. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""If you have a moment, walk over to the kitchen island, afterwards see if you can spot Nida and once that is done walk after them until the living room."""
+test_00267,gpsr,bangkok_home,"If you have a moment, in the bedroom, approach the person showing to the right with a finger and share the current time."
+test_00268,finals,germanopen2026,"1. In the corridor, somebody dropped a coffee creamer on the floor.
+2. You see the plate sitting on the tv stand."
+test_00269,gpsr,salvador2025,"If you have a moment, somewhere in the living room is the one on their feet, find them; then stay behind them wherever they go."
+test_00270,gpsr,bangkok_home,Malee is in the bedroom and would like a fried seaweed from the tea table.
+test_00271,finals,template2026,"1. There is a visitor outside the exit door. After your welcome they say: ""follow Angel from the refrigerator to the living room"""
+test_00272,gpsr,template2026,"Morgan is in the kitchen, go say hello, afterwards walk after them until the bookshelf."
+test_00273,finals,germanopen2026,1. You see the fork sitting on the couch table.
+test_00274,finals,bangkok_home,"1. On the dishwasher you spot a fork that should be stored elsewhere.
+2. The laundry basket has been forgotten at the tv cabinet."
+test_00275,gpsr,bangkok_home,"Alright, start at the sofa, afterwards see if you can spot the one whose hand points right; then bring them along to the study room, thank you."
+test_00276,gpsr,template2026,go to the office then find a toy and get it and bring it to Angel in the bathroom
+test_00277,gpsr,incheon2026,check uh the counter and report how many fabrics you see
+test_00278,finals,bangkok_home,"1. Someone at the spirit shelf puts a hand up and asks you: ""Make your way over to the living room, afterwards there should be an oyster sauce, find it, next collect it, next get rid of it in the trash.""
+2. Nobody closed the dishwasher.
+3. You notice a spoon lying on the ground in the study room."
+test_00279,gpsr,template2026,"If you have a moment, I'd love a cornflakes, there is one on the dishwasher."
+test_00280,gpsr,germanopen2026,er alright in in the corridor get hold of james then walk after them thank you um
+test_00281,finals,incheon2026,"1. On the sofa you spot a seaweed that should be stored elsewhere.
+2. There is a visitor outside the exit door. After your welcome they say: ""in the living room locate the person who is standing up and and once that is done stay behind them until you reach like the kitchen""
+3. You meet a person at the coffee table who needs help: ""er make your way over to the laundry next see if you can spot the um seated person then stay behind them until you reach the laundry table"""
+test_00282,gpsr,incheon2026,"If you have a moment, in the kitchen there is a blue shirt, find it and once that is done get hold of it, next in the living room, hand it over to Angel."
+test_00283,gpsr,germanopen2026,look for a cleaning supply in the corridor then take it and give it to James in the bedroom
+test_00284,finals,incheon2026,"1. On the dinner table you spot a black shirt that should be stored elsewhere.
+2. Nobody closed the dishwasher."
+test_00285,gpsr,incheon2026,uh uh if you have a moment somewhere in the living room is the one who has taken a seat find them afterwards walk after them
+test_00286,finals,germanopen2026,"1. In the utility room, somebody dropped a fork on the floor.
+2. You meet a person at the couch table who needs help: ""Check the bedroom and report how many people are seated."""
+test_00287,finals,bangkok_home,"1. In the study room, somebody dropped a notebook on the floor."
+test_00288,gpsr,bangkok_home,okay so the one who has taken a seat at the bed needs to get to the entrance show them the way
+test_00289,gpsr,template2026,okay so somewhere in the kitchen is the er person showing to the left with a finger find them next walk after them until the the entrance
+test_00290,gpsr,germanopen2026,"Hey robot, make your way over to the washing machine, next see if you can spot a soap, afterwards get hold of it, afterwards get rid of it in the trash."
+test_00291,gpsr,salvador2025,fetch a fruit from the dishwasher and give it to Francisco in the kitchen
+test_00292,gpsr,germanopen2026,look for a fruit in the kitchen then fetch it and throw it in the trash
+test_00293,finals,germanopen2026,"1. Someone at the shelf puts a hand up and asks you: ""uh uh if you have a moment start at the kitchen then there should be a toiletry find it then get hold of it then pass it to george who is in the kitchen""
+2. You see the ice tea sitting on the nightstand."
+test_00294,finals,bangkok_home,"1. You meet a person at the wardrobe who needs help: ""like in the okay so kitchen how many people do you see wearing red t shirts""
+2. There is a visitor outside the exit door. After your welcome they say: ""er er alright an oyster sauce on the bedside table should go on the spirit shelf instead please move it thank you"""
+test_00295,finals,incheon2026,"1. Someone at the refrigerator puts a hand up and asks you: ""Would you mind getting me a rubiks cube off the dishwasher?"""
+test_00296,gpsr,germanopen2026,go to the shelf then look for the standing person and follow them to the living room
+test_00297,finals,bangkok_home,"1. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""On the garden table, what's the thinnest dish?""
+2. On the sink you spot a sparkling water that should be stored elsewhere.
+3. Someone at the sink puts a hand up and asks you: ""If you have a moment, somewhere in the living room is the one holding up their left arm, find them; then walk them to the study room."""
+test_00298,finals,bangkok_home,"1. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""check the balcony for a snack afterwards collect it afterwards uh drop it off at the the sink""
+2. On the writing desk you spot a banana that should be stored elsewhere."
+test_00299,finals,template2026,1. You see the knife sitting on the sofa.
+test_00300,finals,salvador2025,"1. You see the coffee sitting on the sofa.
+2. You notice a sponge lying on the ground in the office."
+test_00301,gpsr,germanopen2026,"Mia is in the kitchen, go say hello; then mention the current time to them."
+test_00302,finals,germanopen2026,"1. You meet a person at the dishwasher who needs help: ""Hey robot, hand me a dish, it is over on the cabinet.""
+2. On the desk you spot an avocado that should be stored elsewhere.
+3. In the utility room, somebody dropped a cloth on the floor."
+test_00303,finals,incheon2026,"1. You see the seaweed sitting on the dishwasher.
+2. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""okay so hey robot check uh the living room for simone then share the day of the the week we are on with them"""
+test_00304,gpsr,incheon2026,"I'd love a red bull, there should be one somewhere in the kitchen."
+test_00305,gpsr,salvador2025,"If you have a moment, Aline, who is in the office, would like to know what your team is called."
+test_00306,finals,bangkok_home,"1. There is a visitor outside the exit door. After your welcome they say: ""Alright, the one waving their hand in the balcony wants to know your team's affiliation, go tell them, thank you."""
+test_00307,finals,salvador2025,1. You see the dishwasher with its door wide open.
+test_00308,gpsr,salvador2025,um er hey robot check the the bedroom for patricia next mention the current time to them
+test_00309,gpsr,incheon2026,er hey robot walk over to the exit afterwards there should be a lemon find it then relocate it to the coffee table
+test_00310,finals,incheon2026,"1. You meet a person at the kitchen trash bin who needs help: ""Alright, proceed to the bedroom and once that is done there should be a mangostane, find it, afterwards get hold of it, afterwards dispose of it, thank you."""
+test_00311,gpsr,bangkok_home,make your way over to the er study room afterwards like get hold of malee and once that is done walk after them
+test_00312,gpsr,bangkok_home,"Alright, the one holding up their left arm in the study room wants to know which institution your team belongs to, go tell them, thank you."
+test_00313,gpsr,incheon2026,Start at the living room; then see if you can spot Angel; then share the country your team comes from with them.
+test_00314,gpsr,salvador2025,"Hey robot, proceed to the bedroom, next get hold of the seated person, afterwards mention the current time to them."
+test_00315,gpsr,bangkok_home,"Start at the balcony; then see if you can spot a chili paste, afterwards get hold of it; then in the balcony, hand it over to Nida."
+test_00316,gpsr,bangkok_home,go to the living room then locate a drink and fetch it and give it to Somchai in the kitchen
+test_00317,finals,germanopen2026,1. You notice an ice tea lying on the ground in the bedroom.
+test_00318,gpsr,bangkok_home,"Alright, I'd love a tissue box, there is one on the spirit shelf, thank you."
+test_00319,gpsr,salvador2025,"Hey robot, in the living room, get hold of Jose, afterwards walk after them until the office."
+test_00320,gpsr,incheon2026,"Collect a red bull from the counter, afterwards in the kitchen, hand it over to the one holding up their left arm."
+test_00321,gpsr,incheon2026,okay so would you mind getting me a plate off the uh coffee table
+test_00322,finals,bangkok_home,"1. You see the oyster sauce sitting on the bedside table.
+2. You notice a guava lying on the ground in the study room.
+3. You see the dishwasher with its door wide open."
+test_00323,finals,salvador2025,"1. Someone at the microwave puts a hand up and asks you: ""Hey robot, look at each dish on the bed and report the thinnest one.""
+2. On the tv stand you spot a pear that should be stored elsewhere."
+test_00324,finals,template2026,"1. Someone at the tv stand puts a hand up and asks you: ""The one whose hand points right in the kitchen wants to know a little about who you are, go tell them."""
+test_00325,gpsr,salvador2025,um check the like office for a tuna next relocate it to the bedside table
+test_00326,gpsr,germanopen2026,"If you have a moment, compare the things on the fridge and report the largest one."
+test_00327,gpsr,incheon2026,in in the laundry how many people do you um see seated
+test_00328,gpsr,template2026,"In the office, look for the seated person and stay behind them wherever they go."
+test_00329,finals,salvador2025,1. You notice an apple lying on the ground in the office.
+test_00330,gpsr,bangkok_home,"I'd like a tissue box, there is one on the spirit shelf."
+test_00331,gpsr,bangkok_home,alright i'd love a toiletry like there is one on the garden table thank you
+test_00332,gpsr,incheon2026,look at each dish on the okay so tv stand and report the heaviest one
+test_00333,gpsr,germanopen2026,"The one dressed in a yellow t shirt is in the corridor, go say hello, next stay behind them wherever they go."
+test_00334,finals,template2026,"1. You see the apple sitting on the sink.
+2. You notice a strawberry lying on the ground in the office."
+test_00335,finals,salvador2025,"1. You see the tuna sitting on the bed.
+2. Someone at the seats puts a hand up and asks you: ""Walk over to the bed, afterwards see if you can spot Antonia and once that is done mention what your team is called to them."""
+test_00336,gpsr,template2026,find a sitting person in the living room and follow them
+test_00337,gpsr,germanopen2026,okay so um someone is in the the kitchen i'd like to know their name
+test_00338,gpsr,bangkok_home,"Check the balcony for a toiletry, next get hold of it, afterwards dispose of it."
+test_00339,gpsr,template2026,in the bedroom get hold of adele and once that is done walk them to to the um side tables
+test_00340,gpsr,bangkok_home,"Proceed to the bedroom; then see if you can spot a coconut water, afterwards relocate it to the tea table."
+test_00341,finals,germanopen2026,"1. You notice a milk lying on the ground in the utility room.
+2. You see the cloth sitting on the nightstand."
+test_00342,finals,incheon2026,1. The laundry basket has been forgotten at the laundry table.
+test_00343,gpsr,bangkok_home,okay so if you have a moment the person at the dish washer wants to know the name of the person at the writing desk find out and tell them
+test_00344,gpsr,bangkok_home,compare the things on the the tea like table and report the largest one
+test_00345,gpsr,incheon2026,um look at each toy on the counter and report the smallest one
+test_00346,gpsr,incheon2026,grasp a yellow bellpepper from the cooking table and place it on the washing machine
+test_00347,finals,incheon2026,1. On the tv stand you spot a spoon that should be stored elsewhere.
+test_00348,gpsr,bangkok_home,I want to know the number of people wearing red jackets in the study room.
+test_00349,gpsr,salvador2025,tell me how many cleaning supplies there are on the tv stand
+test_00350,gpsr,incheon2026,"In the living room, locate the one whose hand points left, afterwards walk them to the laundry trash bin."
+test_00351,finals,salvador2025,"1. You see the milk sitting on the cabinet.
+2. You meet a person at the side table who needs help: ""Start at the living room, next see if you can spot a cup, afterwards get hold of it, next pass it to the one on their feet, who is in the office."""
+test_00352,finals,germanopen2026,1. You notice a mixed nuts lying on the ground in the corridor.
+test_00353,gpsr,bangkok_home,Look at each seasoning on the garden table and report the lightest one.
+test_00354,gpsr,salvador2025,Start at the microwave and once that is done see if you can spot the person who is standing up and once that is done walk after them until the sofa.
+test_00355,finals,bangkok_home,"1. You meet a person at the wardrobe who needs help: ""Ploy is in the bedroom, go say hello; then stay behind them wherever they go.""
+2. You see the rambutan sitting on the fridge."
+test_00356,gpsr,salvador2025,Check the sink and report how many cleaning supplies you see.
+test_00357,finals,germanopen2026,"1. Someone at the drawer puts a hand up and asks you: ""Alright, out of everything on the washing machine, I want to know the biggest item, thank you."""
+test_00358,gpsr,incheon2026,"If you have a moment, check the laundry for a white shirt, next relocate it to the sofa."
+test_00359,gpsr,incheon2026,uh in the laundry there is a cleaning supply find it next get hold of it then pass it to the one who has taken a seat who is in the kitchen
+test_00360,gpsr,incheon2026,"Alright, starting from the entrance, stay behind Adel until you reach the bedroom, thank you."
+test_00361,finals,bangkok_home,"1. On the tv cabinet you spot a banana that should be stored elsewhere.
+2. Someone at the washing machine puts a hand up and asks you: ""Beam is in the study room and would like a chili paste from the dishwasher.""
+3. There is a visitor outside the exit door. After your welcome they say: ""Walk over to the spirit shelf and once that is done get hold of the person who has lain down, next stay behind them wherever they go."""
+test_00362,gpsr,germanopen2026,if you have a moment jack is er in the living room and would like a toiletry from the arm chair
+test_00363,gpsr,bangkok_home,er if you have a moment we no longer need a green tea er that is somewhere in in the study room dispose of it
+test_00364,gpsr,bangkok_home,er the person at the entrance wants to uh know the gesture of the person at the writing desk find out and tell them
+test_00365,gpsr,incheon2026,"In the living room, give a warm greeting to the person who has a gray blouse on and once that is done mention some facts about yourself to them."
+test_00366,gpsr,incheon2026,"Alright, we no longer need a grey shirt that is somewhere in the kitchen, dispose of it, thank you."
+test_00367,gpsr,bangkok_home,okay so uh hey robot the one dressed in a blue tee shirt is in the bedroom go say hello and once that is done walk after them until the kitchen
+test_00368,gpsr,salvador2025,if you have a moment start at the office afterwards see if you can spot like francisca then mention what day we have tomorrow to them
+test_00369,gpsr,incheon2026,Compare the things on the coffee table and report the biggest one.
+test_00370,gpsr,germanopen2026,"Start at the trash bin, afterwards get hold of the person who has lain down; then walk after them."
+test_00371,gpsr,bangkok_home,"If you have a moment, in the balcony, give a warm greeting to Somchai; then walk them to the sofa."
+test_00372,gpsr,bangkok_home,um if you have a moment in the bedroom get hold of ploy next walk them to to the okay so living room
+test_00373,finals,salvador2025,"1. You meet a person at the microwave who needs help: ""like retrieve a fruit which you will um find on the sofa afterwards i want it handed to me"""
+test_00374,gpsr,bangkok_home,"Alright, proceed to the kitchen, afterwards see if you can spot the person who has lain down and once that is done share the current day of the month with them, thank you."
+test_00375,gpsr,bangkok_home,alright at the bed look for the one whose hand points left and stay behind them uh wherever they go thank you
+test_00376,gpsr,bangkok_home,on the garden table what's the okay so smallest snack
+test_00377,gpsr,template2026,guide the person wearing a gray coat from the dishwasher to the potted plant
+test_00378,gpsr,salvador2025,salute Francisco in the kitchen and say your teams country
+test_00379,gpsr,template2026,"Walk over to the side tables, afterwards there should be a banana, find it, afterwards collect it and once that is done dispose of it."
+test_00380,gpsr,salvador2025,okay so like if you have a moment adriana is at the waste basket and and will walk to the living room follow them there
+test_00381,gpsr,salvador2025,uh start at the dishwasher next see if you can spot the one whose hand points left afterwards stay behind them wherever they go
+test_00382,finals,template2026,"1. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""Start at the sofa, next see if you can spot Jules, afterwards bring them along to the living room."""
+test_00383,finals,bangkok_home,"1. Someone at the exit puts a hand up and asks you: ""Start at the kitchen and once that is done see if you can spot Suda, afterwards stay behind them wherever they go.""
+2. In the bedroom, somebody dropped a guava on the floor."
+test_00384,finals,template2026,1. On the sink you spot a tomato soup that should be stored elsewhere.
+test_00385,gpsr,bangkok_home,I want to know the number of people wearing orange sweaters in the study room.
+test_00386,finals,incheon2026,"1. There is a visitor outside the exit door. After your welcome they say: ""If you have a moment, in the kitchen, approach the one holding up their right arm and share today's day.""
+2. You notice a sponge lying on the ground in the bedroom."
+test_00387,gpsr,salvador2025,okay so hey like robot check the kitchen for joao next walk after them
+test_00388,finals,template2026,"1. You see the pear sitting on the pantry.
+2. There is a visitor outside the exit door. After your welcome they say: ""go to the kitchen then find a food and fetch it and bring it to me"""
+test_00389,gpsr,template2026,"Make your way over to the bedroom, next get hold of the person who is standing up, afterwards stay behind them until you reach the living room."
+test_00390,gpsr,incheon2026,"In the living room, how many people do you see seated?"
+test_00391,gpsr,incheon2026,"If you have a moment, walk over to the laundry, next see if you can spot the seated person and once that is done share what the clock says with them."
+test_00392,finals,salvador2025,1. On the tv stand you spot a corn flour that should be stored elsewhere.
+test_00393,gpsr,bangkok_home,"I'd like a fork, there is one on the tv cabinet."
+test_00394,finals,germanopen2026,"1. You notice a sponge lying on the ground in the utility room.
+2. You see the dishwasher with its door wide open.
+3. Someone at the kitchen counter puts a hand up and asks you: ""get a fruit from the tv stand and put it on the washing machine"""
+test_00395,gpsr,incheon2026,"Walk over to the living room, next there should be a plate, find it, afterwards collect it, next come back to me with it."
+test_00396,finals,bangkok_home,"1. In the balcony, somebody dropped a coconut roll on the floor."
+test_00397,gpsr,incheon2026,"Hey robot, make your way over to the laundry; then get hold of the person who has lain down, next walk after them."
+test_00398,gpsr,template2026,er if you have a moment in the bathroom there is a snack find it next get hold of it afterwards set it down on the desk
+test_00399,gpsr,salvador2025,"Alright, proceed to the bed and once that is done see if you can spot the one who is lying flat, afterwards stay behind them wherever they go, thank you."
+test_00400,gpsr,germanopen2026,"Alright, somewhere in the kitchen is the seated person, find them and once that is done stay behind them wherever they go, thank you."
+test_00401,finals,bangkok_home,"1. On the washing machine you spot a banana that should be stored elsewhere.
+2. Someone at the sink puts a hand up and asks you: ""uh er out of every drink on the bed i want to to know the smallest"""
+test_00402,finals,salvador2025,"1. You meet a person at the shelf who needs help: ""uh hey robot uh start at the dishwasher next see if you can spot the one whose hand points right afterwards bring them along to the bedroom""
+2. You notice a ketchup lying on the ground in the kitchen."
+test_00403,finals,template2026,"1. Someone at the coatrack puts a hand up and asks you: ""uh alright check the living room for the person who is standing up afterwards walk after them until the exit thank you""
+2. On the bedside table you spot an apple that should be stored elsewhere."
+test_00404,gpsr,salvador2025,um if you have a moment fernanda is in the bedroom go say hello afterwards mention the team name you compete under to them
+test_00405,finals,incheon2026,"1. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""Would you mind getting me a red bellpepper off the bed?"""
+test_00406,gpsr,template2026,"If you have a moment, the one dressed in a white blouse is in the office, go say hello, next share the current day of the week with them."
+test_00407,gpsr,bangkok_home,"If you have a moment, the person who waves at you at the entrance needs to get to the balcony, show them the way."
+test_00408,finals,incheon2026,"1. Someone at the exit puts a hand up and asks you: ""um um would you mind getting me a blue shirt off the coffee table"""
+test_00409,gpsr,salvador2025,hey robot juliana who is in the office would like to know which institution your team like belongs to to
+test_00410,finals,bangkok_home,"1. You notice a tiger balm lying on the ground in the bedroom.
+2. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""Start at the balcony, afterwards see if you can spot the seated person, next share some facts about yourself with them."""
+test_00411,gpsr,incheon2026,Check the living room for the one waving their hand and once that is done walk after them until the cooking table.
+test_00412,gpsr,incheon2026,like uh alright out of everything on the washing machine i want to know the the heaviest item thank you
+test_00413,gpsr,salvador2025,"Adriana is in the living room, find them, next share your team's affiliation with them."
+test_00414,finals,salvador2025,"1. In the kitchen, somebody dropped a peanuts on the floor.
+2. You meet a person at the side table who needs help: ""In the living room, get hold of Marcia, next stay behind them until you reach the tv stand."""
+test_00415,gpsr,salvador2025,Proceed to the bedroom and once that is done see if you can spot the person who is standing up; then share the country your team comes from with them.
+test_00416,gpsr,incheon2026,"Hey robot, check the kitchen for Angel, afterwards stay behind them until you reach the laundry."
+test_00417,gpsr,salvador2025,um like the person who waves at you in the office wants to know the current day of the month go tell them
+test_00418,gpsr,germanopen2026,grasp a drink from the sink and bring it to me
+test_00419,gpsr,bangkok_home,"Hey robot, check the writing desk and report how many toiletries you see."
+test_00420,gpsr,bangkok_home,"Hey robot, I'd like a talcum powder, there is one on the bookcase."
+test_00421,gpsr,template2026,navigate to the bathroom then meet Charlie and guide them to the bedroom
+test_00422,finals,template2026,1. You see the dishwasher with its door wide open.
+test_00423,gpsr,germanopen2026,"Alright, look at each dish on the drawer and report the largest one, thank you."
+test_00424,finals,bangkok_home,1. You see the oyster sauce sitting on the fridge.
+test_00425,gpsr,bangkok_home,mint is okay so in the living room and would like a mango from from the writing desk
+test_00426,gpsr,bangkok_home,I want to know the number of toiletries on the kitchen island.
+test_00427,gpsr,incheon2026,"Hey robot, start at the laundry; then get hold of Jules, next bring them along to the kitchen."
+test_00428,gpsr,bangkok_home,"I'd like a banana, there is one on the spirit shelf."
+test_00429,gpsr,incheon2026,Would you mind getting me a mangostane off the laundry trash bin?
+test_00430,gpsr,template2026,"If you have a moment, check the bedroom for a soccer ball and once that is done get hold of it, next in the office, hand it over to the seated person."
+test_00431,gpsr,germanopen2026,walk over to the like kitchen next see if you can spot benjamin um next walk after them
+test_00432,gpsr,template2026,navigate to the bathroom then meet Morgan and follow them to the waste basket
+test_00433,gpsr,bangkok_home,"Alright, check the kitchen for Tawan, next stay behind them wherever they go, thank you."
+test_00434,gpsr,salvador2025,"Get to know Jose at the tv stand, afterwards locate them in the bedroom."
+test_00435,finals,bangkok_home,"1. In the kitchen, somebody dropped a shrimp chips on the floor.
+2. You see the mug sitting on the bookcase.
+3. There is a visitor outside the exit door. After your welcome they say: ""Alright, a tissue box is on the garden table, I want it here with me, thank you."""
+test_00436,gpsr,bangkok_home,"A rambutan is on the bed, I want it here with me."
+test_00437,gpsr,incheon2026,There's a person in the bedroom. What's their pose?
+test_00438,gpsr,germanopen2026,"In the bedroom, give a warm greeting to Ava, next mention a little about who you are to them."
+test_00439,finals,bangkok_home,"1. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""Hey robot, check the bedroom for a dish and once that is done collect it, afterwards get rid of it in the trash."""
+test_00440,gpsr,bangkok_home,find a person raising their left arm in the balcony and say what day is tomorrow
+test_00441,finals,salvador2025,"1. In the office, somebody dropped a ketchup on the floor.
+2. You see the dishwasher with its door wide open.
+3. You see the fork sitting on the sink."
+test_00442,gpsr,template2026,like out of every snack on the bed i want to know the smallest
+test_00443,finals,salvador2025,"1. Someone at the tv stand puts a hand up and asks you: ""Proceed to the living room; then there should be a drink, find it and once that is done get hold of it; then in the office, hand it over to Antonia.""
+2. You see the ketchup sitting on the shelf."
+test_00444,gpsr,incheon2026,tell me what is the lightest object on the washing machine
+test_00445,gpsr,template2026,"Alright, make your way over to the bedroom, next get hold of the seated person and once that is done share the current day of the month with them, thank you."
+test_00446,gpsr,bangkok_home,Proceed to the sink and once that is done see if you can spot a toiletry; then get hold of it; then get rid of it in the trash.
+test_00447,gpsr,template2026,give me a tropical juice from the bed
+test_00448,gpsr,incheon2026,"Alright, in the living room, give a warm greeting to Morgan, afterwards share which institution your team belongs to with them, thank you."
+test_00449,gpsr,incheon2026,"A peach is on the shelf, I want it here with me."
+test_00450,gpsr,incheon2026,if you have a moment the one whose hand points right in the bedroom wants to know some facts about yourself like go tell them
+test_00451,gpsr,template2026,"If you have a moment, we no longer need a lemon that is somewhere in the living room, dispose of it."
+test_00452,gpsr,salvador2025,"Hand me a snack, it is over on the cabinet."
+test_00453,finals,salvador2025,"1. Someone at the bar puts a hand up and asks you: ""I want to know the number of foods on the refrigerator.""
+2. You notice a corn flour lying on the ground in the living room."
+test_00454,finals,salvador2025,"1. In the kitchen, somebody dropped a bowl on the floor."
+test_00455,gpsr,bangkok_home,okay so uh make your way over to the bedroom then get hold of the the one who is lying flat then mention the team name you compete under to them
+test_00456,finals,bangkok_home,"1. On the writing desk you spot a spoon that should be stored elsewhere.
+2. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""Check the balcony for the one on their feet and once that is done share what the clock says with them.""
+3. You meet a person at the exit who needs help: ""Out of every seasoning on the tv cabinet, I want to know the biggest."""
+test_00457,finals,incheon2026,"1. In the laundry, somebody dropped a white shirt on the floor.
+2. Someone at the cooking table puts a hand up and asks you: ""somewhere in the bedroom is the one holding up there left arm find them and once that is done stay behind them uh until you reach the kitchen""
+3. You see the dishwasher with its door wide open."
+test_00458,gpsr,bangkok_home,"If you have a moment, somewhere in the kitchen is the person showing to the right with a finger, find them and once that is done mention what the clock says to them."
+test_00459,gpsr,bangkok_home,"Collect a fruit from the tv cabinet, next come back to me with it."
+test_00460,gpsr,salvador2025,"Hey robot, proceed to the desk and once that is done see if you can spot the person who is standing up; then share the current day of the week with them."
+test_00461,finals,incheon2026,"1. You meet a person at the sink who needs help: ""Start at the kitchen and once that is done see if you can spot Adel, afterwards bring them along to the bedroom.""
+2. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""Hey robot, check the kitchen and report how many people are wearing black coats.""
+3. You see the laundry basket standing by the coffee table."
+test_00462,finals,template2026,"1. You meet a person at the dishwasher who needs help: ""Check the kitchen for Angel, afterwards stay behind them until you reach the office."""
+test_00463,gpsr,template2026,introduce yourself to Angel in the bathroom and follow them to the bedroom
+test_00464,finals,germanopen2026,"1. Nobody closed the dishwasher.
+2. Someone at the trash bin puts a hand up and asks you: ""would uh you mind getting me an orange juice off the dishwasher"""
+test_00465,gpsr,incheon2026,"The one dressed in an orange blouse at the bedside table needs to get to the cabinet, show them the way."
+test_00466,finals,template2026,1. Nobody closed the dishwasher.
+test_00467,gpsr,salvador2025,uh if you have a moment at the sofa look for the person whose left arm is raised and stay behind them wherever they go
+test_00468,gpsr,incheon2026,"Hey robot, Jules is in the laundry, find them; then bring them along to the kitchen."
+test_00469,finals,germanopen2026,"1. Someone at the washing machine puts a hand up and asks you: ""If you have a moment, in the kitchen, give a warm greeting to Emily; then mention what the clock says to them.""
+2. You see the cookies sitting on the dining table.
+3. Nobody closed the dishwasher."
+test_00470,gpsr,incheon2026,go to the sofa then look for a food and grasp it and bring it to the person pointing to the right in the kitchen
+test_00471,finals,bangkok_home,"1. In the kitchen, somebody dropped a mango on the floor.
+2. You meet a person at the bed who needs help: ""Walk over to the shoe rack, next there should be a drink, find it, afterwards get hold of it, next in the living room, hand it over to the one on their feet.""
+3. You see the fork sitting on the sofa."
+test_00472,gpsr,template2026,"Alright, start at the armchair and once that is done see if you can spot Robin; then walk after them until the office, thank you."
+test_00473,gpsr,template2026,"Hey robot, the person whose left arm is raised in the living room wants to know the current day of the month, go tell them."
+test_00474,gpsr,template2026,alright a bowl is on um the shelf i want it here with me me thank you
+test_00475,gpsr,germanopen2026,alright er at the t v stand you'll see the one dressed in a yellow coat walk them to the corridor thank you
+test_00476,gpsr,germanopen2026,"In the kitchen, approach the one waving their hand and share the current day of the month."
+test_00477,finals,incheon2026,1. Nobody closed the dishwasher.
+test_00478,gpsr,bangkok_home,"Alright, Beam is at the writing desk and needs to get to the living room, show them the way, thank you."
+test_00479,gpsr,template2026,er if you have a moment see if you can spot a fork in in the bathroom next collect it next pass it to the one who has taken a seat who is in the office
+test_00480,gpsr,template2026,There's a person in the kitchen. What's their name?
+test_00481,finals,template2026,"1. On the bed you spot a sugar that should be stored elsewhere.
+2. You notice a cola lying on the ground in the bedroom."
+test_00482,gpsr,template2026,alright in the bathroom there is a rubik's cube find it afterwards collect it next drop it off at the desk um thank you
+test_00483,finals,salvador2025,"1. You see the dishwasher with its door wide open.
+2. In the kitchen, somebody dropped a coke on the floor."
+test_00484,gpsr,salvador2025,"Alright, retrieve a milk, which you will find on the desk and once that is done come back to me with it, thank you."
+test_00485,gpsr,bangkok_home,"If you have a moment, the person at the sink wants to know the pose of the person at the spirit shelf, find out and tell them."
+test_00486,gpsr,bangkok_home,Check the living room for Somchai; then walk after them.
+test_00487,gpsr,bangkok_home,follow the person pointing to the left in the living room
+test_00488,gpsr,bangkok_home,hey robot somewhere in the kitchen is the one holding up there right uh arm find them then walk them to the balcony
+test_00489,finals,template2026,"1. You meet a person at the trashbin who needs help: ""If you have a moment, out of everything on the bed, I want to know the heaviest item."""
+test_00490,gpsr,bangkok_home,we no longer need a mug that is er on the sink dispose of it
+test_00491,finals,germanopen2026,"1. You meet a person at the drawer who needs help: ""Hey robot, start at the dresser and once that is done get hold of the person showing to the right with a finger and once that is done walk after them."""
+test_00492,gpsr,incheon2026,Simone is in the living room and would like a peach from the laundry table.
+test_00493,gpsr,bangkok_home,if you have a like moment at the the fridge look for er the one whose hand points right and stay behind them wherever they go
+test_00494,gpsr,incheon2026,"Proceed to the living room; then see if you can spot a grey shirt; then get hold of it; then in the laundry, hand it over to the person who waves at you."
+test_00495,gpsr,incheon2026,hey robot check on the the person at the um t v stand and report back their pose
+test_00496,finals,bangkok_home,"1. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""navigate to the tea table then meet Malee and follow them to the wardrobe"""
+test_00497,gpsr,bangkok_home,um in the living room give a like warm greeting to ploy then stay behind them wherever they go
+test_00498,gpsr,incheon2026,"Walk over to the laundry, afterwards see if you can spot a knife; then relocate it to the dinner table."
+test_00499,finals,germanopen2026,"1. You see the toothpaste sitting on the washing machine.
+2. The laundry basket has been forgotten at the bar.
+3. You notice an orange juice lying on the ground in the corridor."
+test_00500,gpsr,template2026,follow the person pointing to the left in the bedroom
+test_00501,gpsr,incheon2026,er uh compare the things on the laundry table and report the largest one
+test_00502,finals,germanopen2026,"1. The laundry basket has been forgotten at the bar.
+2. You meet a person at the couch table who needs help: ""At the coat hanger you'll see the person who has a white t shirt on, walk them to the couch table.""
+3. In the kitchen, somebody dropped a bread on the floor."
+test_00503,finals,incheon2026,1. You see the dishwasher tab sitting on the washing machine.
+test_00504,gpsr,salvador2025,i want to know the number of foods on er the cabinet
+test_00505,gpsr,incheon2026,"Hey robot, the one dressed in a gray shirt at the shelf needs to get to the kitchen, show them the way."
+test_00506,finals,salvador2025,1. On the sofa you spot an apple that should be stored elsewhere.
+test_00507,gpsr,incheon2026,say the day of the month to the waving person in the kitchen
+test_00508,gpsr,germanopen2026,"The person showing to the left with a finger in the utility room wants to know the day of the week we are on, go tell them."
+test_00509,gpsr,incheon2026,"If you have a moment, somewhere in the laundry is the person showing to the left with a finger, find them and once that is done bring them along to the kitchen."
+test_00510,gpsr,germanopen2026,alright in the corridor approach the one holding up their uh left arm and share which institution your team belongs like to thank you
+test_00511,gpsr,bangkok_home,tell me what is the thinnest snack on the rice cooker shelf
+test_00512,finals,germanopen2026,"1. You notice a bowl lying on the ground in the corridor.
+2. The laundry basket has been forgotten at the dresser."
+test_00513,gpsr,incheon2026,we no longer need a cup like that is on the cabinet dispose of it
+test_00514,gpsr,germanopen2026,find a person pointing to the left in the living room and follow them
+test_00515,gpsr,incheon2026,take Jane from the tv stand to the cooking table
+test_00516,gpsr,salvador2025,alright check the kitchen for the um person who waves at you next mention what day we have today like to them thank you
+test_00517,gpsr,germanopen2026,"Hey robot, in the bedroom there is a toiletry, find it; then collect it, next pass it to the one whose hand points right, who is in the living room."
+test_00518,gpsr,incheon2026,tell me what is the largest object on the coffee table
+test_00519,gpsr,salvador2025,"Alright, I want to know the number of foods on the bar, thank you."
+test_00520,finals,template2026,"1. You meet a person at the refrigerator who needs help: ""If you have a moment, check on the person in the office and report back their gesture.""
+2. You see the pear sitting on the sink."
+test_00521,gpsr,incheon2026,"Hey robot, in the living room, approach the one holding up their left arm and share a little about who you are."
+test_00522,gpsr,incheon2026,alright in the living room locate the um seated person and uh once that is done walk them to the sink thank you
+test_00523,finals,germanopen2026,"1. You see the lemon sitting on the nightstand.
+2. Nobody closed the dishwasher.
+3. You notice a knife lying on the ground in the corridor."
+test_00524,gpsr,bangkok_home,"Make your way over to the recycling bin, next see if you can spot Nida and once that is done walk after them."
+test_00525,gpsr,incheon2026,"Hey robot, in the living room, give a warm greeting to Charlie; then walk them to the kitchen trash bin."
+test_00526,finals,incheon2026,"1. On the dinner table you spot a red bull that should be stored elsewhere.
+2. In the kitchen, somebody dropped a red bellpepper on the floor."
+test_00527,gpsr,incheon2026,go to the laundry then look for a sponge and grasp it and bring it to me
+test_00528,gpsr,bangkok_home,"Somewhere in the balcony is the one who is lying flat, find them and once that is done mention today's day to them."
+test_00529,gpsr,bangkok_home,"Hey robot, a palm sugar on the rice cooker shelf should go on the sink instead, please move it."
+test_00530,gpsr,incheon2026,on um the t v stand what's the largest food
+test_00531,gpsr,incheon2026,tell me what is the thinnest object on the counter
+test_00532,gpsr,salvador2025,"The person at the sofa wants to know the name of the person at the refrigerator, find out and tell them."
+test_00533,gpsr,incheon2026,er compare the things on the cabinet and report the biggest one
+test_00534,gpsr,incheon2026,go to the laundry then meet Jules and follow them
+test_00535,finals,germanopen2026,"1. You meet a person at the couch table who needs help: ""uh check the utility room for a milk and once that is done er get hold of it afterwards in the living room hand it over to henry""
+2. You notice a hand creme lying on the ground in the living room.
+3. You see the cup sitting on the desk."
+test_00536,gpsr,germanopen2026,alright i'd love a gum there should be um one somewhere in the the utility room thank you
+test_00537,gpsr,germanopen2026,at the sink you'll see uh the one dressed in a yellow blouse walk them to the corridor
+test_00538,finals,bangkok_home,"1. There is a visitor outside the exit door. After your welcome they say: ""Alright, in the living room, get hold of Mint, afterwards stay behind them wherever they go, thank you.""
+2. You see the dishwasher with its door wide open."
+test_00539,gpsr,salvador2025,"Alright, in the kitchen there is a snack, find it; then get hold of it and once that is done get rid of it in the trash, thank you."
+test_00540,gpsr,germanopen2026,George is in the kitchen and would like a dish from the washing machine.
+test_00541,gpsr,salvador2025,I want to know the number of drinks on the shelf.
+test_00542,gpsr,incheon2026,okay so there is someone at the laundry trash bin the person whose right arm is raised follow them
+test_00543,gpsr,germanopen2026,meet Benjamin at the washing machine then locate them in the living room
+test_00544,gpsr,template2026,check the office for simone then okay so er bring them along to the bedroom
+test_00545,gpsr,incheon2026,"In the living room, get hold of Simone, afterwards stay behind them wherever they go."
+test_00546,finals,bangkok_home,1. You see the spoon sitting on the dishwasher.
+test_00547,gpsr,bangkok_home,um start at the living room next there should be a drink find er it afterwards get hold of it then pass it to to mint who is in the study room
+test_00548,gpsr,bangkok_home,take Somchai from the kitchen island to the balcony
+test_00549,gpsr,bangkok_home,"Hey robot, make your way over to the bedside table, next see if you can spot Mint, afterwards walk after them."
+test_00550,finals,salvador2025,"1. You meet a person at the trash bin who needs help: ""okay so hey robot check the the sink and report okay so how many fruits you see"""
+test_00551,gpsr,bangkok_home,navigate to the writing desk then meet Beam and guide them to the kitchen
+test_00552,gpsr,germanopen2026,of okay so all the objects on the er washing machine which is the largest
+test_00553,gpsr,germanopen2026,"If you have a moment, get to know Sophia at the dishwasher, afterwards locate them in the corridor."
+test_00554,gpsr,bangkok_home,grasp a tiger balm from the sofa and throw it in the trash
+test_00555,gpsr,bangkok_home,like if you have a moment start at the er entrance next get hold of the the one who has taken a seat next walk after them
+test_00556,gpsr,germanopen2026,hey robot proceed um to the corridor and once that is done see if you can spot samuel afterwards share what day we have today with them
+test_00557,finals,bangkok_home,"1. You meet a person at the fridge who needs help: ""If you have a moment, there should be a fruit on the fridge, get it, next drop it off at the tv cabinet."""
+test_00558,finals,bangkok_home,1. You see the banana chips sitting on the writing desk.
+test_00559,gpsr,salvador2025,go to the microwave then locate the person pointing to the left and say your teams name
+test_00560,gpsr,incheon2026,fetch a white shirt from the cabinet and bring it to me
+test_00561,gpsr,incheon2026,take a fabric from the dishwasher and put it on the counter
+test_00562,gpsr,template2026,Check the refrigerator and report how many toys you see.
+test_00563,gpsr,germanopen2026,"If you have a moment, check the kitchen and report how many people are lying flat."
+test_00564,gpsr,bangkok_home,"Hey robot, walk over to the garden table and once that is done there should be a talcum powder, find it and once that is done relocate it to the bookcase."
+test_00565,gpsr,salvador2025,"Hey robot, check the office and report how many people are wearing white t shirts."
+test_00566,gpsr,incheon2026,"Hey robot, in the bedroom, locate the one who is lying flat, afterwards mention which institution your team belongs to to them."
+test_00567,gpsr,germanopen2026,okay so hey robot see if you can spot a food in the living room and once that is done get hold of it afterwards pass it to samuel who is in the living room
+test_00568,finals,template2026,"1. On the shelf you spot a plum that should be stored elsewhere.
+2. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""If you have a moment, there should be a tennis ball on the refrigerator, get it; then come back to me with it."""
+test_00569,gpsr,germanopen2026,"Hey robot, retrieve a toiletry, which you will find on the dresser, afterwards get rid of it in the trash."
+test_00570,gpsr,bangkok_home,say hello to Arthit in the balcony and follow them to the kitchen
+test_00571,finals,germanopen2026,"1. Someone at the bed puts a hand up and asks you: ""tell me the pose of the person at the trash bin""
+2. On the bar you spot an apple that should be stored elsewhere.
+3. Nobody closed the dishwasher."
+test_00572,gpsr,bangkok_home,"Hey robot, in the living room, give a warm greeting to Arthit; then stay behind them wherever they go."
+test_00573,finals,template2026,"1. Someone at the coatrack puts a hand up and asks you: ""tell me how many cleaning supplies there are on the tv stand""
+2. The doorbell rings: a guest is behind the exit door. Once welcomed, they ask: ""tell me what is the largest cleaning supply on the side tables"""
+test_00574,gpsr,germanopen2026,"Make your way over to the washing machine, afterwards see if you can spot an ice tea and once that is done collect it, next pass it to Lily, who is in the living room."
+test_00575,gpsr,incheon2026,fetch a fork from the dinner table and deliver it to Jane in the living room
+test_00576,gpsr,salvador2025,meet Carlos in the kitchen and follow them
+test_00577,finals,bangkok_home,"1. In the bedroom, somebody dropped a stapler on the floor."
+test_00578,gpsr,incheon2026,"If you have a moment, check the washing machine and report how many cleaning supplies you see."
+test_00579,gpsr,incheon2026,meet Robin in the laundry and follow them
+test_00580,gpsr,bangkok_home,"Hey robot, check the bedroom for Ploy, next mention which institution your team belongs to to them."
+test_00581,gpsr,incheon2026,somewhere in the kitchen is the um person who has er lain down find them afterwards bring them along to to the living room
+test_00582,gpsr,bangkok_home,"In the balcony there is a marker pen, find it and once that is done get hold of it, afterwards pass it to the one who is lying flat, who is in the kitchen."
+test_00583,gpsr,bangkok_home,um hey robot make your way over to the writing desk next get hold of the one on their feet okay so next share the current day of the month with them
+test_00584,gpsr,germanopen2026,"The person whose left arm is raised in the corridor wants to know the day of the week we are on, go tell them."
+test_00585,finals,template2026,1. You see the baseball sitting on the sink.
+test_00586,finals,template2026,"1. You notice a sponge lying on the ground in the bathroom.
+2. You meet a person at the kitchen table who needs help: ""alright at the cabinet you'll see the person um who waves at you walk them to the waste basket thank you""
+3. On the sofa you spot a tennis ball that should be stored elsewhere."
+test_00587,gpsr,incheon2026,"The one holding up their right arm in the kitchen wants to know your team's affiliation, go tell them."
+test_00588,gpsr,template2026,"Alright, out of everything on the sink, I want to know the heaviest item, thank you."
+test_00589,gpsr,bangkok_home,"At the entrance you'll see the seated person, walk them to the study room."
+test_00590,finals,germanopen2026,"1. You meet a person at the trash bin who needs help: ""okay so uh the person whose right arm is raised in the kitchen wants to know today's day go tell them""
+2. The laundry basket has been forgotten at the shelf."
+test_00591,gpsr,bangkok_home,uh check the bedroom for a dish afterwards get hold of it afterwards pass it to the one who is like lying flat who is in the balcony
+test_00592,gpsr,salvador2025,"If you have a moment, in the bedroom, locate the person who has lain down, next mention tomorrow's day to them."
+test_00593,gpsr,incheon2026,"If you have a moment, Robin is at the sink and needs to get to the sofa, show them the way."
+test_00594,gpsr,incheon2026,"Hey robot, see if you can spot a toy in the laundry and once that is done relocate it to the shelf."
+test_00595,finals,incheon2026,1. You see the white shirt sitting on the coffee table.
+test_00596,finals,template2026,"1. In the bedroom, somebody dropped a tuna on the floor.
+2. Someone at the desk lamp puts a hand up and asks you: ""In the living room, how many people do you see waving a hand?""
+3. There is a visitor outside the exit door. After your welcome they say: ""Alright, check the bedroom for the one who is lying flat, afterwards walk after them until the office, thank you."""
+test_00597,gpsr,salvador2025,"If you have a moment, see if you can spot a knife in the kitchen and once that is done collect it, next dispose of it."
+test_00598,gpsr,incheon2026,"Alright, compare the things on the laundry table and report the biggest one, thank you."
+test_00599,finals,bangkok_home,"1. You meet a person at the tea table who needs help: ""Somewhere in the balcony is the person showing to the right with a finger, find them and once that is done bring them along to the sink.""
+2. There is a visitor outside the exit door. After your welcome they say: ""The one whose hand points right in the balcony wants to know which institution your team belongs to, go tell them."""
