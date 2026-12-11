@@ -1,0 +1,188 @@
+{
+ "arena": "bangkok_home",
+ "title": "Bangkok Home (fictional)",
+ "source": "written for this benchmark",
+ "instruction_point": "instruction point",
+ "rooms": [
+  "living room",
+  "kitchen",
+  "bedroom",
+  "study room",
+  "balcony"
+ ],
+ "locations": [
+  {
+   "name": "sofa",
+   "placement": true
+  },
+  {
+   "name": "tea table",
+   "placement": true
+  },
+  {
+   "name": "tv cabinet",
+   "placement": true
+  },
+  {
+   "name": "shoe rack",
+   "placement": false
+  },
+  {
+   "name": "rice cooker shelf",
+   "placement": true
+  },
+  {
+   "name": "kitchen island",
+   "placement": true
+  },
+  {
+   "name": "fridge",
+   "placement": true
+  },
+  {
+   "name": "sink",
+   "placement": true
+  },
+  {
+   "name": "dishwasher",
+   "placement": true
+  },
+  {
+   "name": "bed",
+   "placement": true
+  },
+  {
+   "name": "wardrobe",
+   "placement": false
+  },
+  {
+   "name": "bedside table",
+   "placement": true
+  },
+  {
+   "name": "writing desk",
+   "placement": true
+  },
+  {
+   "name": "bookcase",
+   "placement": true
+  },
+  {
+   "name": "spirit shelf",
+   "placement": true
+  },
+  {
+   "name": "washing machine",
+   "placement": true
+  },
+  {
+   "name": "garden table",
+   "placement": true
+  },
+  {
+   "name": "recycling bin",
+   "placement": false
+  },
+  {
+   "name": "entrance",
+   "placement": false
+  },
+  {
+   "name": "exit",
+   "placement": false
+  }
+ ],
+ "names": [
+  "Somchai",
+  "Malee",
+  "Ploy",
+  "Arthit",
+  "Krit",
+  "Nida",
+  "Tawan",
+  "Mint",
+  "Beam",
+  "Suda"
+ ],
+ "categories": [
+  {
+   "plural": "drinks",
+   "singular": "drink",
+   "default_location": "fridge",
+   "objects": [
+    "thai tea",
+    "coconut water",
+    "soy milk",
+    "green tea",
+    "sparkling water"
+   ]
+  },
+  {
+   "plural": "fruits",
+   "singular": "fruit",
+   "default_location": "tea table",
+   "objects": [
+    "mango",
+    "rambutan",
+    "guava",
+    "pomelo",
+    "banana"
+   ]
+  },
+  {
+   "plural": "snacks",
+   "singular": "snack",
+   "default_location": "tv cabinet",
+   "objects": [
+    "shrimp chips",
+    "fried seaweed",
+    "coconut roll",
+    "banana chips"
+   ]
+  },
+  {
+   "plural": "seasonings",
+   "singular": "seasoning",
+   "default_location": "rice cooker shelf",
+   "objects": [
+    "fish sauce",
+    "chili paste",
+    "palm sugar",
+    "oyster sauce"
+   ]
+  },
+  {
+   "plural": "dishes",
+   "singular": "dish",
+   "default_location": "kitchen island",
+   "objects": [
+    "bowl",
+    "plate",
+    "spoon",
+    "fork",
+    "mug"
+   ]
+  },
+  {
+   "plural": "stationery items",
+   "singular": "stationery item",
+   "default_location": "writing desk",
+   "objects": [
+    "notebook",
+    "stapler",
+    "ruler",
+    "marker pen"
+   ]
+  },
+  {
+   "plural": "toiletries",
+   "singular": "toiletry",
+   "default_location": "bedside table",
+   "objects": [
+    "tiger balm",
+    "talcum powder",
+    "tissue box"
+   ]
+  }
+ ]
+}

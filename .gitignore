@@ -221,3 +221,17 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# --- walkie-agent-bench ---
+# ANSWERS. This repo is public: never commit anything from private/.
+private/*
+!private/README.md
+solution*.csv
+third_party/
+results/*
+!results/README.md
+*.zip
+notebooks/submission.csv
+llm_cache.jsonl
+notebooks/lora/
+notebooks/walkie-lora/

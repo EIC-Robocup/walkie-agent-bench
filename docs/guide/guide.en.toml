@@ -1,0 +1,20 @@
+title        = "Walkie Planner Challenge: Kaggle Participant Guide"
+subtitle     = "Turn spoken-style commands into robot plans: read the task, make a first submission, use a language model on a GPU or through OpenRouter, then fine-tune your own."
+running_head = "Walkie Planner Challenge · Participant Guide"
+mark         = "WALKIE-AGENT-BENCH"
+cover_image  = "assets/robocup2027.png"
+cover_lines  = [
+  "RoboCup@Home GPSR and Finals · dataset v1",
+  "Edition {date}",
+]
+output       = "walkie-kaggle-guide-en.pdf"
+lang         = "en"
+chapters     = "chapters_en"
+figures      = "fig/en"
+
+[words]
+chapter  = "Chapter"
+intro    = "Intro"
+contents = "Contents"
+figure   = "Figure"
+edition  = "Edition"
