@@ -1,0 +1,164 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="490.32pt" height="145.44pt" viewBox="0 0 490.32 145.44" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-11T16:27:56.174370</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 145.44 
+L 490.32 145.44 
+L 490.32 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 12.02688 77.28 
+L 107.39952 77.28 
+Q 110.2896 77.28 110.2896 74.544 
+L 110.2896 25.296 
+Q 110.2896 22.56 107.39952 22.56 
+L 12.02688 22.56 
+Q 9.1368 22.56 9.1368 25.296 
+L 9.1368 74.544 
+Q 9.1368 77.28 12.02688 77.28 
+z
+" clip-path="url(#p6d07acdbac)" style="fill: #ffffff; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 134.85528 77.28 
+L 230.22792 77.28 
+Q 233.118 77.28 233.118 74.544 
+L 233.118 25.296 
+Q 233.118 22.56 230.22792 22.56 
+L 134.85528 22.56 
+Q 131.9652 22.56 131.9652 25.296 
+L 131.9652 74.544 
+Q 131.9652 77.28 134.85528 77.28 
+z
+" clip-path="url(#p6d07acdbac)" style="fill: #f4f4f4; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 257.68368 77.28 
+L 353.05632 77.28 
+Q 355.9464 77.28 355.9464 74.544 
+L 355.9464 25.296 
+Q 355.9464 22.56 353.05632 22.56 
+L 257.68368 22.56 
+Q 254.7936 22.56 254.7936 25.296 
+L 254.7936 74.544 
+Q 254.7936 77.28 257.68368 77.28 
+z
+" clip-path="url(#p6d07acdbac)" style="fill: #ffffff; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 380.51208 77.28 
+L 475.88472 77.28 
+Q 478.7748 77.28 478.7748 74.544 
+L 478.7748 25.296 
+Q 478.7748 22.56 475.88472 22.56 
+L 380.51208 22.56 
+Q 377.622 22.56 377.622 25.296 
+L 377.622 74.544 
+Q 377.622 77.28 380.51208 77.28 
+z
+" clip-path="url(#p6d07acdbac)" style="fill: #ffffff; stroke: #111111; stroke-width: 0.9; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 428.1984 77.28 
+L 428.1984 118.32 
+L 59.7132 118.32 
+" clip-path="url(#p6d07acdbac)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linecap: square"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 600; font-size: 8.6px; font-family: 'IBM Plex Sans', 'IBM Plex Sans Thai'; text-anchor: middle; fill: #111111" x="59.7132" y="45.7616" transform="rotate(-0 59.7132 45.7616)">Measure on dev</text>
+   </g>
+   <g id="text_2">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans', 'IBM Plex Sans Thai'; text-anchor: middle; fill: #6b6b6b" x="59.7132" y="64.4656" transform="rotate(-0 59.7132 64.4656)">by style and kind</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 600; font-size: 8.6px; font-family: 'IBM Plex Sans', 'IBM Plex Sans Thai'; text-anchor: middle; fill: #111111" x="182.5416" y="45.7616" transform="rotate(-0 182.5416 45.7616)">Read the mistakes</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans', 'IBM Plex Sans Thai'; text-anchor: middle; fill: #6b6b6b" x="182.5416" y="64.4656" transform="rotate(-0 182.5416 64.4656)">at least 20 rows</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 600; font-size: 8.6px; font-family: 'IBM Plex Sans', 'IBM Plex Sans Thai'; text-anchor: middle; fill: #111111" x="305.37" y="45.7616" transform="rotate(-0 305.37 45.7616)">Form a hypothesis</text>
+   </g>
+   <g id="text_6">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans', 'IBM Plex Sans Thai'; text-anchor: middle; fill: #6b6b6b" x="305.37" y="64.4656" transform="rotate(-0 305.37 64.4656)">what fails most?</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 600; font-size: 8.6px; font-family: 'IBM Plex Sans', 'IBM Plex Sans Thai'; text-anchor: middle; fill: #111111" x="428.1984" y="45.7616" transform="rotate(-0 428.1984 45.7616)">Change one thing</text>
+   </g>
+   <g id="text_8">
+    <text style="font-size: 7px; font-family: 'IBM Plex Sans', 'IBM Plex Sans Thai'; text-anchor: middle; fill: #6b6b6b" x="428.1984" y="64.4656" transform="rotate(-0 428.1984 64.4656)">note before and after</text>
+   </g>
+   <g id="text_9">
+    <text style="font-size: 7.8px; font-family: 'IBM Plex Sans', 'IBM Plex Sans Thai'; text-anchor: middle; fill: #6b6b6b" x="245.16" y="133.272" transform="rotate(-0 245.16 133.272)">repeat; submit when dev really improves</text>
+   </g>
+   <g id="patch_6">
+    <path d="M 110.2896 49.92 
+Q 121.1274 49.92 130.958969 49.92 
+" clip-path="url(#p6d07acdbac)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 127.758969 48.32 
+L 130.958969 49.92 
+L 127.758969 51.52 
+z
+" clip-path="url(#p6d07acdbac)" style="fill: #111111; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 233.118 49.92 
+Q 243.9558 49.92 253.787369 49.92 
+" clip-path="url(#p6d07acdbac)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 250.587369 48.32 
+L 253.787369 49.92 
+L 250.587369 51.52 
+z
+" clip-path="url(#p6d07acdbac)" style="fill: #111111; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 355.9464 49.92 
+Q 366.7842 49.92 376.615769 49.92 
+" clip-path="url(#p6d07acdbac)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 373.415769 48.32 
+L 376.615769 49.92 
+L 373.415769 51.52 
+z
+" clip-path="url(#p6d07acdbac)" style="fill: #111111; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 59.7132 118.32 
+Q 59.7132 97.8 59.7132 78.286231 
+" clip-path="url(#p6d07acdbac)" style="fill: none; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+    <path d="M 58.1132 81.486231 
+L 59.7132 78.286231 
+L 61.3132 81.486231 
+z
+" clip-path="url(#p6d07acdbac)" style="fill: #111111; stroke: #111111; stroke-width: 0.9; stroke-linecap: round"/>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p6d07acdbac">
+   <rect x="4.32" y="4.32" width="481.68" height="136.8"/>
+  </clipPath>
+ </defs>
+</svg>

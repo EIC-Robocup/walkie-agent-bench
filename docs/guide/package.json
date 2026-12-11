@@ -1,0 +1,8 @@
+{
+  "name": "guide",
+  "private": true,
+  "description": "KaTeX, for the formulas of the guide (build.py)",
+  "dependencies": {
+    "katex": "0.16.11"
+  }
+}
