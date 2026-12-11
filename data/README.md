@@ -1,37 +1,37 @@
-# ข้อมูล v1
+# Data v1
 
-| ไฟล์ | คอลัมน์ |
+| File | Columns |
 |---|---|
 | `train.csv` | `id, task, arena, input, plan, kind, style` |
 | `test.csv` | `id, task, arena, input` |
 | `sample_submission.csv` | `id, plan` |
-| `arenas.json` | ต่อสนาม: ห้อง สถานที่ (`placement` = วางของได้) ชื่อคน หมวดของและที่เก็บประจำ |
-| `tools.json` | เครื่องมือ 18 ตัว ในรูปแบบ function calling ของ OpenAI |
+| `arenas.json` | per arena: rooms, locations (`placement` = things can be put there), person names, object categories and where each is kept |
+| `tools.json` | the 18 tools, in the OpenAI function-calling format |
 
-- `task`: `gpsr` = คำสั่งเดียว, `finals` = ปัญหาในบ้าน 1–3 ข้อ บางข้อเป็นคำขอจากคน, `multi` = สามคำสั่งในข้อความเดียว
-- `plan`: JSON list ของ `{"name": ..., "arguments": {...}}`
-- `kind`: template ของ generator (GPSR) ชนิดปัญหา (Finals) หรือลูกเล่นที่ใช้ (Multi) คั่นด้วย `+`
-- `style`: ลักษณะข้อความ
-  - `official` ประโยคจาก generator ตรง ๆ ใน Finals หมายถึงเฉพาะคำขอของคน
-  - `reworded` เปลี่ยนสำนวน ความหมายเดิม
-  - `transcript` เหมือนผลจากระบบฟังเสียง: ไม่มีวรรคตอน มีคำติดปาก มีคำที่ฟังเพี้ยน
+- `task`: `gpsr` = one command, `finals` = 1–3 problems around the house, some of them a request from a person, `multi` = three commands in one message
+- `plan`: a JSON list of `{"name": ..., "arguments": {...}}`
+- `kind`: the generator's template (GPSR), the types of problem (Finals) or the twists used (Multi), joined by `+`
+- `style`: how the text reads
+  - `official`: the generator's sentence as it is. In Finals this applies only to the person's request
+  - `reworded`: different wording, same meaning
+  - `transcript`: like the output of speech-to-text: no punctuation, filler words, misheard words
 
-## สร้างอย่างไร
+## How it is built
 
-1. **GPSR** เรียก `CommandGenerator` ทางการ และบันทึกว่าแต่ละช่องสุ่มได้คำอะไร (`generation/recorder.py`)
-   มี test ยืนยันว่า seed เดียวกันได้ประโยคตรงกับของทางการ
-2. **Finals** ใช้รูปแบบปัญหาจาก `EgpsrCommandGenerator` และเพิ่มตะกร้าผ้า ประตูเครื่องล้างจาน และแขกหน้าประตู
-   ตาม[กติกา Finals](https://github.com/RoboCupAtHome/RuleBook/blob/master/tasks/Finals.tex)
-3. **Multi** สุ่มคำสั่ง GPSR สามคำสั่งคนละแบบ ต่อเป็นข้อความเดียว แล้วใส่ลูกเล่น 1–3 อย่าง (`TWISTS` ใน `generation/build.py`)
-   ค่าที่ถูกแก้หรืออ้างถึงต้องถูกพูดครั้งเดียวในข้อความ จึงมีคำตอบเดียว เพิ่มเข้ามาเพราะ model ทำสองแบบแรกได้เกือบเต็ม
-4. **เฉลย** แปลงจากค่าที่บันทึกไว้ด้วยกฎใน [docs/PLAN_RULES.md](../docs/PLAN_RULES.md)
-5. **เปลี่ยนสำนวน** ด้วยคลังประโยค (`phrases/`) ไม่ได้ใช้ LLM อย่างที่กรรมการใช้ในวันแข่ง
-   ข้อดีคือเฉลยไม่เพี้ยน ข้อเสียคือหลากหลายน้อยกว่าของจริง test ใช้คลังคนละชุดกับ train
+1. **GPSR** calls the official `CommandGenerator` and records which word each slot drew (`generation/recorder.py`).
+   A test confirms that the same seed gives the same sentence as the official generator.
+2. **Finals** uses the problem templates of `EgpsrCommandGenerator` and adds the laundry basket, the dishwasher door and the guest at the door,
+   following the [Finals rules](https://github.com/RoboCupAtHome/RuleBook/blob/master/tasks/Finals.tex).
+3. **Multi** draws three GPSR commands with different templates, joins them into one message, then adds 1–3 twists (`TWISTS` in `generation/build.py`).
+   A value that is corrected or referred to is said exactly once in the message, so there is one answer. This task was added because models solved the first two almost completely.
+4. **Answers** are converted from the recorded values with the rules in [docs/PLAN_RULES.md](../docs/PLAN_RULES.md) (in Thai).
+5. **Rewording** comes from phrase banks (`phrases/`), not from an LLM as the referees use on competition day.
+   The upside is that the answers stay right. The downside is less variety than the real thing. Test uses a different bank from train.
 
-## สิ่งที่ต่างจากการแข่งจริง
+## How it differs from the real competition
 
-- generator ทางการออกคำสั่งขึ้นต้น "go to" บ่อยมาก เราจำกัดจำนวนแต่ละแบบเพื่อให้แบบที่หายากถูกวัดด้วย
-- ตัดคำสั่งที่ให้พาคนไปยังที่ที่เขาอยู่แล้ว และสิ่งของที่อยู่ถูกที่อยู่แล้ว
-- Multi ต้องทำทีละคำสั่งจนจบ ส่วนการแข่งจริงทำสลับกันเพื่อประหยัดเวลาได้ (interleaving) และได้คะแนนเพิ่ม
-- ใน Finals บอกปัญหาเป็นข้อความ ส่วนหุ่นยนต์จริงต้องหาเอง
-- ไวยากรณ์แปลก ๆ เช่น "a peanuts" มาจาก generator ทางการ
+- The official generator produces commands that start with "go to" very often. We cap every template so that the rare ones are measured too.
+- Commands that guide a person to where they already are, and objects that are already in the right place, are left out.
+- In Multi each command is finished before the next one starts. In the real competition the robot may interleave them to save time, and scores more for it.
+- In Finals the problems are given as text. A real robot has to find them itself.
+- Odd grammar such as "a peanuts" comes from the official generator.
