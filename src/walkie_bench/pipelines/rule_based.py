@@ -56,6 +56,9 @@ class Pipeline:
         self.names = arena["names"]
         if sample.task == "gpsr":
             return self.command(sample.input, arena["instruction_point"])
+        if sample.task == "multi":  # ignores corrections, cancelled tasks and changes of order
+            return [s for text in re.split(r"(?<=[.?])\s+", sample.input)
+                    for s in self.command(text, arena["instruction_point"])]
         return [s for line in sample.input.splitlines() for s in self.problem(line)]
 
     def person(self, text: str) -> str | None:

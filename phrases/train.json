@@ -82,5 +82,15 @@
   "dishwasher": ["The dishwasher door is open.", "The dishwasher has been left open."],
   "person_request": ["There is a person at the {loc}, their request is: \"{request}\"", "A person at the {loc} is raising their hand. They say: \"{request}\""],
   "guest": ["A guest is waiting behind the exit door. After being welcomed they say: \"{request}\"", "Someone is waiting outside the exit door. Once inside, their request is: \"{request}\""]
+ },
+ "multi": {
+  "first": ["", "First, ", "I have a few things for you. ", "To begin with, "],
+  "next": ["After that, ", "When you are done, ", "Next, "],
+  "reorder": ["But before any of that, ", "Oh, and before you start on those, ", "Actually, do this one first: "],
+  "cancel": ["Actually, forget the {task}.", "On second thought, skip the {task}.", "Never mind the {task}."],
+  "correct": ["Sorry, I said {old}, but I meant {new}.", "Wait, not {old}, make that {new}.", "Correction: {new} instead of {old}."],
+  "again": ["Finally, do the {task} again, but with {new} instead of {old}.", "Last, repeat the {task}, with {new} instead of {old}."],
+  "same_place": ["same place where {thing} was at first", "place where {thing} was to begin with"],
+  "put_away": ["place where it belongs", "location where it is normally kept"]
  }
 }

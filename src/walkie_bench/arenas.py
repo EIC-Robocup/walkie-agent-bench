@@ -21,8 +21,8 @@ def location_names(arena: dict) -> list[str]:
 
 
 def home_of(arena: dict, obj: str) -> str:
-    """The default location of an object, through its category."""
+    """The default location of an object or a category (singular)."""
     for category in arena["categories"]:
-        if obj in category["objects"]:
+        if obj in category["objects"] or obj == category["singular"]:
             return category["default_location"]
     raise KeyError(obj)

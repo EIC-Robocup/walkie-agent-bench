@@ -56,8 +56,11 @@ def score_table(df: pd.DataFrame, predicted: list) -> pd.DataFrame:
 def print_report(scored: pd.DataFrame) -> None:
     columns = ["score", "exact", "step_f1", "valid", "schema_ok"]
     print(scored[columns].mean().round(3).to_string())
-    for key in ("task", "style", "arena", "kind"):
-        rows = scored[scored["task"] == "gpsr"] if key == "kind" else scored
+    tables = [("task", scored), ("style", scored), ("arena", scored)]
+    for task in sorted({"gpsr", "multi"} & set(scored["task"])):
+        rows = scored[scored["task"] == task]
+        tables.append(("kind", rows.assign(kind=rows["kind"].str.split("+")).explode("kind")))  # multi: every twist
+    for key, rows in tables:
         table = rows.groupby(key)[["score", "exact", "step_f1"]].mean().round(3)
         print(f"\n{table.assign(rows=rows.groupby(key).size()).to_string()}")
 
@@ -90,6 +93,8 @@ def cmd_bundle(args) -> None:
     shutil.copy(package / "metric.py", data / "walkie_metric.py")
     shutil.copy(package / "prompting.py", data / "walkie_prompting.py")
     shutil.copy(package / "backends.py", data / "walkie_backends.py")
+    shutil.copy(package / "toolbox.py", data / "walkie_toolbox.py")
+    shutil.copy(package / "checks.py", data / "walkie_checks.py")
     shutil.copy(package / "pipelines" / "rule_based.py", data / "walkie_rules.py")
     shutil.copy(PRIVATE / "solution.csv", host)
     shutil.copy(package / "metric.py", host / "walkie_metric.py")
@@ -118,6 +123,8 @@ def predict_all(pipeline, samples: list[Sample]) -> tuple[list, list[float]]:
 def cmd_run(args) -> None:
     (REPO / "results").mkdir(exist_ok=True)
     df = read_split(args.split)
+    if args.task:
+        df = df[df["task"] == args.task]
     if args.limit:
         df = df.sample(min(args.limit, len(df)), random_state=0)
     arenas = load_arenas()
@@ -161,9 +168,10 @@ def main() -> None:
     bundle.set_defaults(func=cmd_bundle)
 
     run = commands.add_parser("run", help="run a pipeline and score it")
-    run.add_argument("--pipeline", required=True, help="rule_based, llm or module:Class")
+    run.add_argument("--pipeline", required=True, help="rule_based, llm, fallback or module:Class")
     run.add_argument("-o", "--option", action="append", default=[], metavar="KEY=VALUE")
     run.add_argument("--split", default="dev", choices=["dev", "train", "test"], help="test needs private/")
+    run.add_argument("--task", choices=["gpsr", "finals", "multi"], help="score one task only")
     run.add_argument("--limit", type=int, help="score a random subset")
     run.add_argument("--out", help="output folder (default: results/<time>-<pipeline>)")
     run.set_defaults(func=cmd_run)

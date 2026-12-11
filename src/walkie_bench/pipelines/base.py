@@ -23,7 +23,7 @@ from typing import Protocol
 @dataclass(frozen=True)
 class Sample:
     id: str
-    task: str  # "gpsr" or "finals"
+    task: str  # "gpsr", "finals" or "multi"
     input: str
     arena: dict  # one entry of arenas.json
 

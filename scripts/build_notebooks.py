@@ -1,7 +1,7 @@
 """notebooks/src/*.py (percent format) -> notebooks/*.ipynb.
 
-Edit the .py files: they diff cleanly. With --run, also execute notebook 01 so it ships
-with its outputs (02 and 03 need a GPU).
+Edit the .py files: they diff cleanly. With --run, also execute notebooks 01 and 04 so they ship
+with their outputs (02 and 03 need a GPU).
 
     uv run python scripts/build_notebooks.py [--run]
 """
@@ -34,7 +34,7 @@ def convert(source: Path) -> nbformat.NotebookNode:
 
 for source in sorted((NOTEBOOKS / "src").glob("*.py")):
     notebook = convert(source)
-    if "--run" in sys.argv and source.stem.startswith("01"):
+    if "--run" in sys.argv and source.stem[:2] in ("01", "04"):
         NotebookClient(notebook, resources={"metadata": {"path": str(NOTEBOOKS)}}).execute()
     nbformat.write(notebook, NOTEBOOKS / f"{source.stem}.ipynb")
     print("wrote", source.stem)

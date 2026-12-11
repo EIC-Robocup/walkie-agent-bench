@@ -9,6 +9,7 @@ import pytest
 
 from walkie_bench.arenas import REPO, load_arenas, location_names
 from walkie_bench.generation import recorder
+from walkie_bench.generation.build import Builder
 from walkie_bench.generation.phrasing import reword
 from walkie_bench.generation.planner import GESTURES, TALK, Planner
 from walkie_bench.metric import score_plan
@@ -80,10 +81,43 @@ def test_every_phrase_uses_all_the_facts_of_its_clause(bank_path):
             want = {same.get(f, f) for f in fields(public[group][kind][0])}
             for phrase in phrases:
                 assert {same.get(f, f) for f in fields(phrase)} == want, (kind, phrase)
+    for key, phrases in bank["multi"].items():
+        for phrase in phrases:
+            assert fields(phrase) == fields(public["multi"][key][0]), (key, phrase)
+    assert set(bank["multi"]) == set(public["multi"])
     for kinds, phrases in bank["whole"].items():
         want = set().union(*(fields(bank["clauses"][k][0]) for k in kinds.split("+")))
         for phrase in phrases:
             assert {same.get(f, f) for f in fields(phrase)} == {same.get(f, f) for f in want}, (kinds, phrase)
+
+
+@needs_upstream
+@each_bank
+def test_several_commands_follow_what_the_speaker_finally_wants(bank_path):
+    """Read the corrections back from the text and check them against the plan."""
+    bank = json.loads(bank_path.read_text())
+    builder = Builder(5, bank, {"template2026": ARENAS["template2026"]}, {"official": 1})
+    flat = lambda plan: [v.lower() for s in plan for v in s["arguments"].values()]
+    pattern = lambda phrase: re.escape(phrase).replace(r"\{old\}", "(?P<old>.+?)").replace(
+        r"\{new\}", "(?P<new>.+?)").replace(r"\{task\}", "(?P<task>.+?)")
+    checked = dict.fromkeys(("correct", "again", "cancel"), 0)
+    for _ in range(600):
+        row = builder.multi("template2026", "official")
+        twists, said = set(row["kind"].split("+")), flat(row["plan"])
+        assert len(row["plan"]) <= 40
+        for twist in checked.keys() & twists:
+            found = next(m for p in bank["multi"][twist] if (m := re.search(pattern(p) + r"(?= |$)", row["input"])))
+            if twist == "correct":
+                assert found["new"].lower() in said, row
+                # With put_away, the old place may return as the home of another object.
+                assert "put_away" in twists or found["old"].lower() not in said, row
+            elif twist == "again":
+                assert found["new"].lower() in said and found["old"].lower() in said, row
+                assert found["new"].lower() in flat(row["plan"][-8:]), row
+            elif found["task"].startswith("task with ") and "same_place" not in twists:
+                assert found["task"].removeprefix("task with ").lower() not in said, row
+            checked[twist] += 1
+    assert min(checked.values()) > 100
 
 
 def labelled_files():

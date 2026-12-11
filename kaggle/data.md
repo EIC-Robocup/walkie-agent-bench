@@ -2,16 +2,16 @@
 
 ## ไฟล์
 
-- **train.csv** 2,400 ข้อพร้อมเฉลย
+- **train.csv** 3,200 ข้อพร้อมเฉลย
 - **test.csv** 600 ข้อ
 - **sample_submission.csv** ตัวอย่างรูปแบบคำตอบ
 - **arenas.json** ห้อง สถานที่ ชื่อคน และของในแต่ละสนาม
 - **tools.json** เครื่องมือ 18 ตัวที่เรียกได้
-- **walkie_metric.py** โค้ดให้คะแนน · **walkie_prompting.py** ตัวช่วยเขียน prompt · **walkie_backends.py** เลือกรัน model บน GPU หรือ OpenRouter · **walkie_rules.py** baseline แบบกฎ
+- **walkie_metric.py** โค้ดให้คะแนน · **walkie_prompting.py** ตัวช่วยเขียน prompt · **walkie_backends.py** เลือกรัน model บน GPU หรือ OpenRouter · **walkie_rules.py** baseline แบบกฎ · **walkie_toolbox.py** สร้างเครื่องมือของตัวเอง · **walkie_checks.py** หาแผนที่เป็นไปไม่ได้
 
 ## คอลัมน์
 
-- `id` · `task` (`gpsr` หรือ `finals`) · `arena` ชื่อสนามใน arenas.json · `input` ข้อความที่ให้มา
+- `id` · `task` (`gpsr`, `finals` หรือ `multi`) · `arena` ชื่อสนามใน arenas.json · `input` ข้อความที่ให้มา
 - `plan` เฉลย เป็น JSON list ของ tool call (เฉพาะ train)
 - `kind` ชนิดคำสั่ง และ `style` (`official`, `reworded`, `transcript`) ไว้วิเคราะห์ผล (เฉพาะ train)
 
@@ -62,6 +62,22 @@
 | ตะกร้าผ้าอยู่ที่ A | navigate(A) → report_problem(laundry_basket) → pick(laundry basket) → navigate(washing machine) → place(laundry basket, washing machine) |
 | คนที่ A มีคำขอ | navigate(A) → report_problem(person_request) → ทำตามคำขอแบบ GPSR |
 | แขกหลังประตู exit | navigate(exit) → open_door(exit) → greet(guest) → ทำตามคำขอแบบ GPSR |
+
+### Multi
+
+สามคำสั่งในข้อความเดียว คนสั่งรออยู่ที่ `instruction point` แผนต้องเป็นไปตาม **สิ่งที่คนพูดต้องการในที่สุด**
+ทำทีละคำสั่งจนจบ ไม่ทำสลับกัน แต่ละคำสั่งเขียนแบบ GPSR
+
+| ลูกเล่น | คนพูดว่า | แผน |
+|---|---|---|
+| reorder | Actually, do this one first: … | คำสั่งนั้นมาก่อน ที่เหลือตามลำดับที่พูด |
+| cancel | Never mind the second task. | ไม่ใส่คำสั่งนั้น |
+| correct | Sorry, I said X, but I meant Y. | ใช้ Y แทน X |
+| again | Finally, do the first task again, but with Y instead of X. | ทำคำสั่งนั้นซ้ำท้ายสุดด้วย Y |
+| same_place | … the place where the cup was at first | สถานที่ของ cup ตามที่พูดไว้ แม้หุ่นยนต์จะย้าย cup ไปแล้ว |
+| put_away | … the place where it belongs | `default_location` ของหมวดนั้น |
+
+"second task" นับตามลำดับที่พูด ข้อที่สลับลำดับจะอ้างด้วยชื่อแทน เช่น "the task with Ana"
 
 ที่มา: คำสั่งสร้างด้วย CommandGenerator ทางการของ RoboCup@Home และคำศัพท์สนามจาก repo การแข่งขันของ RoboCupAtHome
 สนาม `bangkok_home` เป็นสนามสมมติ

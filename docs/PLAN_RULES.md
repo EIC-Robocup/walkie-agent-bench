@@ -46,7 +46,23 @@
 | คนที่ A มีคำขอ | navigate(A) → report_problem(person_request) → ทำตามคำขอแบบ GPSR |
 | แขกหลังประตู exit | navigate(exit) → open_door(exit) → greet(guest) → ทำตามคำขอแบบ GPSR |
 
-กติกานี้ถูกแปลงเป็นโค้ดใน `src/walkie_bench/generation/planner.py`
+## Multi
+
+สามคำสั่งในข้อความเดียว คนสั่งรออยู่ที่ `instruction point` แผนต้องเป็นไปตาม **สิ่งที่คนพูดต้องการในที่สุด**
+ทำทีละคำสั่งจนจบ ไม่ทำสลับกัน แต่ละคำสั่งเขียนแบบ GPSR
+
+| ลูกเล่น | คนพูดว่า | แผน |
+|---|---|---|
+| reorder | Actually, do this one first: … | คำสั่งนั้นมาก่อน ที่เหลือตามลำดับที่พูด |
+| cancel | Never mind the second task. | ไม่ใส่คำสั่งนั้น |
+| correct | Sorry, I said X, but I meant Y. | ใช้ Y แทน X |
+| again | Finally, do the first task again, but with Y instead of X. | ทำคำสั่งนั้นซ้ำท้ายสุดด้วย Y |
+| same_place | … the place where the cup was at first | สถานที่ของ cup ตามที่พูดไว้ แม้หุ่นยนต์จะย้าย cup ไปแล้ว |
+| put_away | … the place where it belongs | `default_location` ของหมวดนั้น |
+
+"second task" นับตามลำดับที่พูด ข้อที่สลับลำดับจะอ้างด้วยชื่อแทน เช่น "the task with Ana"
+
+กติกานี้ถูกแปลงเป็นโค้ดใน `src/walkie_bench/generation/planner.py` ส่วนลูกเล่นของ multi อยู่ใน `build.py`
 
 ## คะแนน
 

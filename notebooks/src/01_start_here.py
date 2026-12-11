@@ -28,7 +28,7 @@ print(len(train), "train |", len(test), "test |", len(arenas), "arenas |", len(t
 train.head(3)
 # %% [markdown]
 # ## ข้อมูล 1 แถว
-# - `task` เป็น `gpsr` (คำสั่งเดียว) หรือ `finals` (รายการปัญหาในบ้าน 1–3 ข้อ)
+# - `task` เป็น `gpsr` (คำสั่งเดียว), `finals` (รายการปัญหาในบ้าน 1–3 ข้อ) หรือ `multi` (สามคำสั่งในข้อความเดียว)
 # - `arena` คือชื่อสนาม ใช้เปิดดูห้อง ของ และคนใน `arenas.json`
 # - `input` คือข้อความที่ model เห็น
 # - `plan` คือเฉลย เป็น JSON list ของ tool call
@@ -40,7 +40,7 @@ def show(row):
         print(f"  {i}. {step['name']}({', '.join(f'{k}={v!r}' for k, v in step['arguments'].items())})")
     print()
 
-for task in ("gpsr", "finals"):
+for task in ("gpsr", "finals", "multi"):
     for row in train[train.task == task].sample(2, random_state=4).itertuples():
         show(row)
 # %% [markdown]
@@ -106,4 +106,5 @@ pd.read_csv("submission.csv").head()
 # ## แบบฝึกหัด
 # 1. หา `kind` ที่คะแนนต่ำสุด แล้วเพิ่มกฎให้มัน คะแนนขึ้นเท่าไร
 # 2. อ่าน `transcript` สัก 10 ตัวอย่าง มีคำไหนที่ระบบฟังเสียงได้ยินผิดบ้าง
-# 3. ไปต่อที่โน้ตบุ๊ก 02 เพื่อใช้ language model
+# 3. กฎชุดนี้ไม่เข้าใจ "never mind" กับ "I meant" ใน `multi` เพิ่มได้ไหม
+# 4. ไปต่อที่โน้ตบุ๊ก 02 เพื่อใช้ language model

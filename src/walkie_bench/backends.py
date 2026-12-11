@@ -65,7 +65,7 @@ def get_secret(name: str) -> str | None:
 class LocalModel:
     """A Hugging Face chat model on this machine. `model` may also be an already loaded model."""
 
-    def __init__(self, model="Qwen/Qwen3-4B", tokenizer=None, batch_size: int = 8, max_new_tokens: int = 600):
+    def __init__(self, model="Qwen/Qwen3-4B", tokenizer=None, batch_size: int = 8, max_new_tokens: int = 1200):
         import torch
         from transformers import AutoModelForCausalLM, AutoTokenizer
 
@@ -113,11 +113,11 @@ class ChatAPI:
     """
 
     def __init__(self, model: str, base_url: str, api_key: str | None = None, cache: str = "llm_cache.jsonl",
-                 workers: int = 8, per_minute: int | None = None, max_tokens: int = 1000,
-                 retries: int = 5, timeout: int = 180, extra: dict | None = None):
+                 workers: int = 8, per_minute: int | None = None, max_tokens: int = 1500,
+                 retries: int = 5, timeout: float = 180, extra: dict | None = None):
         self.model, self.url, self.api_key = model, base_url.rstrip("/") + "/chat/completions", api_key
         self.workers, self.max_tokens = int(workers), int(max_tokens)
-        self.retries, self.timeout, self.extra = int(retries), int(timeout), extra or {}
+        self.retries, self.timeout, self.extra = int(retries), float(timeout), extra or {}
         self.gap = 60 / float(per_minute) if per_minute else 0.0
         self.next_slot, self.lock = 0.0, threading.Lock()
         self.stop_reason: str | None = None

@@ -39,7 +39,7 @@ from walkie_prompting import build_messages, extract_plan, pick_examples
 BACKEND = os.getenv("WALKIE_BACKEND", "gpu")  # "gpu" | "openrouter" | "api"
 MODEL = os.getenv("WALKIE_MODEL") or {
     "gpu": "Qwen/Qwen3-4B",                      # ช้าไปให้ลอง Qwen/Qwen3-1.7B
-    "openrouter": "google/gemma-4-31b-it:free",  # แบบจ่ายเงินราคาถูก: google/gemma-4-26b-a4b-it
+    "openrouter": "google/gemma-4-31b-it:free",  # แบบจ่ายเงินราคาถูก: qwen/qwen4-35b-a3b
     "api": "qwen3:4b",
 }[BACKEND]
 BASE_URL = os.getenv("WALKIE_BASE_URL", "http://localhost:11434/v1")  # ใช้เฉพาะ BACKEND = "api"
@@ -117,6 +117,8 @@ pd.DataFrame({"id": test.id, "plan": [plans.get(i) or "[]" for i in test.id]}).t
 pd.read_csv("submission.csv").head()
 # %% [markdown]
 # ## แบบฝึกหัด
+# ใช้ได้เฉพาะ model แบบ open-weight (ดูแท็บ Rules) รุ่นใหม่ออกบ่อย ดูรายชื่อล่าสุดได้ที่ openrouter.ai/models
+#
 # 1. เปลี่ยน `SHOTS` เป็น 0, 2, 8 แล้วเทียบคะแนน dev
 # 2. อ่านข้อที่ผิด แล้วแก้กติกา (`RULES` ใน `walkie_prompting.py`) คัดลอกมาแก้ในโน้ตบุ๊กได้เลย
 # 3. ตรวจคำตอบก่อนส่ง: ชื่อสถานที่ที่ไม่มีใน `arenas.json` ควรแก้เป็นชื่อที่ใกล้ที่สุด (ลอง `difflib.get_close_matches`)
