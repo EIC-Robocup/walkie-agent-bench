@@ -10,7 +10,7 @@
 # %%
 import os
 
-os.environ.setdefault("CUDA_VISIBLE_DEVICES", "0")  # ใช้ GPU ตัวเดียว เลี่ยง DataParallel
+os.environ["CUDA_VISIBLE_DEVICES"] = "0"  # ใช้ GPU ตัวเดียว เลี่ยง DataParallel
 
 import json
 import sys
@@ -18,7 +18,13 @@ from pathlib import Path
 
 import pandas as pd
 import torch
-from peft import LoraConfig, get_peft_model
+
+try:
+    from peft import LoraConfig, get_peft_model
+except ImportError:
+    import subprocess
+    subprocess.run([sys.executable, "-m", "pip", "install", "-q", "peft"], check=True)
+    from peft import LoraConfig, get_peft_model
 from transformers import AutoModelForCausalLM, AutoTokenizer, Trainer, TrainingArguments
 
 roots = [Path("/kaggle/input"), Path("../dist/kaggle/competition_data"), Path("dist/kaggle/competition_data")]
@@ -31,7 +37,8 @@ from walkie_prompting import describe_arena, extract_plan
 MODEL = os.getenv("WALKIE_MODEL", "Qwen/Qwen3-1.7B")
 EPOCHS = 2
 MAX_STEPS = int(os.getenv("WALKIE_MAX_STEPS", -1))         # -1 = ฝึกครบตาม EPOCHS
-BATCH = int(os.getenv("WALKIE_BATCH", 8))
+TRAIN_BATCH = int(os.getenv("WALKIE_TRAIN_BATCH", 2))       # หน่วยความจำไม่พอให้ใช้ 1
+BATCH = int(os.getenv("WALKIE_BATCH", 8))                  # batch ตอนทำนาย
 DEV_ROWS = int(os.getenv("WALKIE_DEV_ROWS", 120))
 TEST_ROWS = int(os.getenv("WALKIE_TEST_ROWS", 0)) or None  # None = ทั้งหมด
 
@@ -87,6 +94,9 @@ model = get_peft_model(model, LoraConfig(
     r=16, lora_alpha=32, lora_dropout=0.05, task_type="CAUSAL_LM",
     target_modules=["q_proj", "k_proj", "v_proj", "o_proj", "up_proj", "down_proj", "gate_proj"],
 ))
+for p in model.parameters():
+    if p.requires_grad:
+        p.data = p.data.float()  # ส่วนที่ฝึกต้องเป็น fp32 ไม่เช่นนั้น fp16 training จะ error
 model.print_trainable_parameters()
 model.enable_input_require_grads()  # จำเป็นเมื่อใช้ gradient checkpointing คู่กับ LoRA
 
@@ -94,7 +104,7 @@ trainer = Trainer(
     model=model,
     args=TrainingArguments(
         output_dir="lora", num_train_epochs=EPOCHS, max_steps=MAX_STEPS,
-        per_device_train_batch_size=4, gradient_accumulation_steps=2, learning_rate=2e-4,
+        per_device_train_batch_size=TRAIN_BATCH, gradient_accumulation_steps=8 // TRAIN_BATCH, learning_rate=2e-4,
         lr_scheduler_type="cosine", warmup_steps=10, logging_steps=10, save_strategy="no",
         fp16=device == "cuda", gradient_checkpointing=True, remove_unused_columns=False, report_to="none",
     ),

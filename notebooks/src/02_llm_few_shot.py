@@ -19,7 +19,7 @@
 # %%
 import os
 
-os.environ.setdefault("CUDA_VISIBLE_DEVICES", "0")  # GPU ตัวเดียวก็พอ
+os.environ["CUDA_VISIBLE_DEVICES"] = "0"  # GPU ตัวเดียวก็พอ
 
 import json
 import sys
@@ -112,7 +112,7 @@ if BACKEND != "gpu" and backend.usage["requests"]:
 # %%
 part = test.head(TEST_ROWS) if TEST_ROWS else test
 plans = dict(zip(part.id, predict(list(part.itertuples()))))
-print("ยังไม่ได้คำตอบ:", sum(not plans.get(i) for i in test.id), "ข้อ")
+print("ยังไม่ได้คำตอบ:", sum(p is None for p in plans.values()), "ข้อ")
 pd.DataFrame({"id": test.id, "plan": [plans.get(i) or "[]" for i in test.id]}).to_csv("submission.csv", index=False)
 pd.read_csv("submission.csv").head()
 # %% [markdown]

@@ -2,6 +2,7 @@
 
 import json
 import random
+import re
 
 import pandas as pd
 import pytest
@@ -15,6 +16,9 @@ from walkie_bench.tools import PERSON_STATES, TOPICS, validate_call
 
 needs_upstream = pytest.mark.skipif(not recorder.UPSTREAM_DIR.exists(), reason="run: walkie-bench fetch")
 ARENAS = load_arenas()
+# The held-out bank exists only on the host's machine, but most test rows are built from it.
+BANKS = [p for p in (REPO / "phrases/train.json", REPO / "private/phrases_test.json") if p.exists()]
+each_bank = pytest.mark.parametrize("bank_path", BANKS, ids=lambda p: p.stem)
 
 
 @needs_upstream
@@ -35,9 +39,10 @@ def test_recording_does_not_change_the_official_sentences(arena):
 
 
 @needs_upstream
-def test_every_official_template_has_a_planner_rule_and_phrases():
+@each_bank
+def test_every_official_template_has_a_planner_rule_and_phrases(bank_path):
     official = recorder.make_recorder(ARENAS["template2026"])
-    bank = json.loads((REPO / "phrases/train.json").read_text())
+    bank = json.loads(bank_path.read_text())
     for kind in [*official.templates, *official.followup_templates]:
         assert hasattr(Planner, "on_" + kind)
         assert kind in bank["clauses"]
@@ -48,8 +53,9 @@ def test_every_official_template_has_a_planner_rule_and_phrases():
 
 
 @needs_upstream
-def test_rewording_keeps_every_place_name_and_object():
-    bank = json.loads((REPO / "phrases/train.json").read_text())
+@each_bank
+def test_rewording_keeps_every_place_name_and_object(bank_path):
+    bank = json.loads(bank_path.read_text())
     generator, rng = recorder.make_recorder(ARENAS["template2026"]), random.Random(0)
     random.seed(0)
     for _ in range(3000):
@@ -60,6 +66,24 @@ def test_rewording_keeps_every_place_name_and_object():
                 if slot in ("name", "room", "room2", "loc", "loc2", "loc_room", "plcmtLoc", "plcmtLoc2",
                             "obj", "singCat", "plurCat", "colorClothe", "colorClothes", "persInfo", "objComp"):
                     assert value.lower() in text, (text, clause)
+
+
+@each_bank
+def test_every_phrase_uses_all_the_facts_of_its_clause(bank_path):
+    """Compare each phrase's fields with the first phrase of the same kind in the public bank."""
+    fields = lambda phrase: set(re.findall(r"\{(\w+)\}", phrase.lower()))
+    public = json.loads(BANKS[0].read_text())
+    bank = json.loads(bank_path.read_text())
+    same = {"at_place": "place", "a_obj": "obj"}
+    for group in ("clauses", "finals"):
+        for kind, phrases in bank[group].items():
+            want = {same.get(f, f) for f in fields(public[group][kind][0])}
+            for phrase in phrases:
+                assert {same.get(f, f) for f in fields(phrase)} == want, (kind, phrase)
+    for kinds, phrases in bank["whole"].items():
+        want = set().union(*(fields(bank["clauses"][k][0]) for k in kinds.split("+")))
+        for phrase in phrases:
+            assert {same.get(f, f) for f in fields(phrase)} == {same.get(f, f) for f in want}, (kinds, phrase)
 
 
 def labelled_files():

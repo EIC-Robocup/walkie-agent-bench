@@ -139,6 +139,10 @@ class ChatAPI:
                 done += answer is not None
                 print(f"  {done}/{len(chats)}", end="\r")
         print()
+        empty = sum(a == "" for a in answers)
+        if empty:
+            print(f"Warning: {empty} empty answers. The model may be spending max_tokens on hidden reasoning: "
+                  "raise max_tokens or choose another model.")
         if self.stop_reason:
             print(f"Stopped early: {self.stop_reason}\n{done}/{len(chats)} answers are saved in {self.cache_path}. "
                   "Run again later to continue from there.")
@@ -170,7 +174,7 @@ class ChatAPI:
             except (OSError, ValueError, KeyError, IndexError, TypeError):  # network trouble or an odd reply
                 time.sleep(2.0**attempt)
                 continue
-            self._save(key, answer, reply.get("usage") or {})
+            self._save(key, answer, reply.get("usage") or {})  # an empty answer is counted but not kept
             return answer
         return None
 
@@ -191,10 +195,12 @@ class ChatAPI:
 
     def _save(self, key: str, answer: str, usage: dict) -> None:
         with self.lock:
-            self.cache[key] = answer
             self.usage["requests"] += 1
             self.usage["prompt_tokens"] += usage.get("prompt_tokens") or 0
             self.usage["completion_tokens"] += usage.get("completion_tokens") or 0
             self.usage["cost_usd"] += usage.get("cost") or 0.0
+            if not answer:
+                return
+            self.cache[key] = answer
             with self.cache_path.open("a", encoding="utf-8") as file:
                 file.write(json.dumps({"key": key, "answer": answer}, ensure_ascii=False) + "\n")

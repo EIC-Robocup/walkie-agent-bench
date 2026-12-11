@@ -75,6 +75,14 @@ def test_final_errors_stop_the_run_and_keep_finished_answers(server, tmp_path, s
     assert ChatAPI("m", server.url, cache=cache).generate(chats("a", "b")) == ["done", "b"]
 
 
+def test_empty_answers_are_reported_and_not_cached(server, tmp_path, capsys):
+    server.script = [(200, {"choices": [{"message": {"content": None}}]})]
+    api = ChatAPI("m", server.url, cache=str(tmp_path / "c"), workers=1)
+    assert api.generate(chats("hi")) == [""]
+    assert "1 empty answers" in capsys.readouterr().out
+    assert api.generate(chats("hi")) == ["hi"]
+
+
 def test_openrouter_settings(server, tmp_path, monkeypatch):
     monkeypatch.delenv("OPENROUTER_API_KEY", raising=False)
     with pytest.raises(RuntimeError, match="OPENROUTER_API_KEY"):
