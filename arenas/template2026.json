@@ -1,0 +1,217 @@
+{
+ "arena": "template2026",
+ "title": "RoboCup@Home CompetitionTemplate",
+ "source": "RoboCupAtHome/CompetitionTemplate@af2972f",
+ "instruction_point": "instruction point",
+ "rooms": [
+  "bedroom",
+  "kitchen",
+  "office",
+  "living room",
+  "bathroom"
+ ],
+ "locations": [
+  {
+   "name": "bed",
+   "placement": true
+  },
+  {
+   "name": "bedside table",
+   "placement": true
+  },
+  {
+   "name": "shelf",
+   "placement": true
+  },
+  {
+   "name": "trashbin",
+   "placement": false
+  },
+  {
+   "name": "dishwasher",
+   "placement": true
+  },
+  {
+   "name": "potted plant",
+   "placement": false
+  },
+  {
+   "name": "kitchen table",
+   "placement": true
+  },
+  {
+   "name": "chairs",
+   "placement": false
+  },
+  {
+   "name": "pantry",
+   "placement": true
+  },
+  {
+   "name": "refrigerator",
+   "placement": true
+  },
+  {
+   "name": "sink",
+   "placement": true
+  },
+  {
+   "name": "cabinet",
+   "placement": true
+  },
+  {
+   "name": "coatrack",
+   "placement": false
+  },
+  {
+   "name": "desk",
+   "placement": true
+  },
+  {
+   "name": "armchair",
+   "placement": false
+  },
+  {
+   "name": "desk lamp",
+   "placement": false
+  },
+  {
+   "name": "waste basket",
+   "placement": false
+  },
+  {
+   "name": "tv stand",
+   "placement": true
+  },
+  {
+   "name": "storage rack",
+   "placement": true
+  },
+  {
+   "name": "lamp",
+   "placement": false
+  },
+  {
+   "name": "side tables",
+   "placement": true
+  },
+  {
+   "name": "sofa",
+   "placement": true
+  },
+  {
+   "name": "bookshelf",
+   "placement": true
+  },
+  {
+   "name": "entrance",
+   "placement": false
+  },
+  {
+   "name": "exit",
+   "placement": false
+  }
+ ],
+ "names": [
+  "Adel",
+  "Angel",
+  "Axel",
+  "Charlie",
+  "Jane",
+  "Jules",
+  "Morgan",
+  "Paris",
+  "Robin",
+  "Simone"
+ ],
+ "categories": [
+  {
+   "plural": "drinks",
+   "singular": "drink",
+   "default_location": "cabinet",
+   "objects": [
+    "juice pack",
+    "cola",
+    "milk",
+    "orange juice",
+    "tropical juice",
+    "red wine",
+    "iced tea"
+   ]
+  },
+  {
+   "plural": "toys",
+   "singular": "toy",
+   "default_location": "bookshelf",
+   "objects": [
+    "tennis ball",
+    "rubiks cube",
+    "baseball",
+    "soccer ball",
+    "dice"
+   ]
+  },
+  {
+   "plural": "fruits",
+   "singular": "fruit",
+   "default_location": "desk",
+   "objects": [
+    "orange",
+    "pear",
+    "peach",
+    "strawberry",
+    "apple",
+    "lemon",
+    "banana",
+    "plum"
+   ]
+  },
+  {
+   "plural": "snacks",
+   "singular": "snack",
+   "default_location": "side tables",
+   "objects": [
+    "cornflakes",
+    "pringles",
+    "cheezit"
+   ]
+  },
+  {
+   "plural": "dishes",
+   "singular": "dish",
+   "default_location": "kitchen table",
+   "objects": [
+    "cup",
+    "bowl",
+    "fork",
+    "plate",
+    "knife",
+    "spoon"
+   ]
+  },
+  {
+   "plural": "food",
+   "singular": "food",
+   "default_location": "pantry",
+   "objects": [
+    "chocolate jello",
+    "coffee grounds",
+    "mustard",
+    "tomato soup",
+    "tuna",
+    "strawberry jello",
+    "spam",
+    "sugar"
+   ]
+  },
+  {
+   "plural": "cleaning supplies",
+   "singular": "cleaning supply",
+   "default_location": "shelf",
+   "objects": [
+    "cleanser",
+    "sponge"
+   ]
+  }
+ ]
+}

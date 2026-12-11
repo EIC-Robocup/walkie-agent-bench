@@ -1,0 +1,177 @@
+{
+ "arena": "salvador2025",
+ "title": "RoboCup 2025 Salvador",
+ "source": "RoboCupAtHome/Salvador2025@e8626e0",
+ "instruction_point": "instruction point",
+ "rooms": [
+  "bedroom",
+  "kitchen",
+  "office",
+  "living room"
+ ],
+ "locations": [
+  {
+   "name": "bedside table",
+   "placement": true
+  },
+  {
+   "name": "side table",
+   "placement": true
+  },
+  {
+   "name": "bed",
+   "placement": true
+  },
+  {
+   "name": "kitchen table",
+   "placement": true
+  },
+  {
+   "name": "dishwasher",
+   "placement": true
+  },
+  {
+   "name": "sink",
+   "placement": true
+  },
+  {
+   "name": "microwave",
+   "placement": false
+  },
+  {
+   "name": "waste basket",
+   "placement": false
+  },
+  {
+   "name": "shelf",
+   "placement": true
+  },
+  {
+   "name": "refrigerator",
+   "placement": true
+  },
+  {
+   "name": "trash bin",
+   "placement": false
+  },
+  {
+   "name": "desk",
+   "placement": true
+  },
+  {
+   "name": "bar",
+   "placement": true
+  },
+  {
+   "name": "tv stand",
+   "placement": true
+  },
+  {
+   "name": "cabinet",
+   "placement": true
+  },
+  {
+   "name": "sofa",
+   "placement": true
+  },
+  {
+   "name": "seats",
+   "placement": false
+  }
+ ],
+ "names": [
+  "Maria",
+  "Ana",
+  "Francisca",
+  "Antonia",
+  "Adriana",
+  "Juliana",
+  "Marcia",
+  "Fernanda",
+  "Patricia",
+  "Aline",
+  "Jose",
+  "Joao",
+  "Antonio",
+  "Francisco",
+  "Carlos"
+ ],
+ "categories": [
+  {
+   "plural": "drinks",
+   "singular": "drink",
+   "default_location": "bar",
+   "objects": [
+    "kuat",
+    "fanta",
+    "milk",
+    "orange juice",
+    "coke",
+    "coffee"
+   ]
+  },
+  {
+   "plural": "fruits",
+   "singular": "fruit",
+   "default_location": "desk",
+   "objects": [
+    "lime",
+    "tangerine",
+    "pear",
+    "lemon",
+    "apple"
+   ]
+  },
+  {
+   "plural": "snacks",
+   "singular": "snack",
+   "default_location": "side table",
+   "objects": [
+    "pringles",
+    "cornflakes",
+    "cheese snack",
+    "peanuts",
+    "gum balls",
+    "crisps",
+    "chocolate bar"
+   ]
+  },
+  {
+   "plural": "foods",
+   "singular": "food",
+   "default_location": "cabinet",
+   "objects": [
+    "corn flour",
+    "ketchup",
+    "broth",
+    "oats",
+    "mayo",
+    "tuna"
+   ]
+  },
+  {
+   "plural": "dishes",
+   "singular": "dish",
+   "default_location": "kitchen table",
+   "objects": [
+    "cup",
+    "bowl",
+    "fork",
+    "plate",
+    "knife",
+    "spoon"
+   ]
+  },
+  {
+   "plural": "cleaning supplies",
+   "singular": "cleaning supply",
+   "default_location": "dishwasher",
+   "objects": [
+    "polish",
+    "cloth",
+    "brush",
+    "sponge"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,194 @@
+{
+ "arena": "incheon2026",
+ "title": "RoboCup 2026 Incheon",
+ "source": "RoboCupAtHome/Incheon2026@993bb70",
+ "instruction_point": "instruction point",
+ "rooms": [
+  "bedroom",
+  "kitchen",
+  "laundry",
+  "living room"
+ ],
+ "locations": [
+  {
+   "name": "laundry table",
+   "placement": true
+  },
+  {
+   "name": "washing machine",
+   "placement": true
+  },
+  {
+   "name": "shelf",
+   "placement": true
+  },
+  {
+   "name": "laundry trash bin",
+   "placement": true
+  },
+  {
+   "name": "bed",
+   "placement": true
+  },
+  {
+   "name": "tv stand",
+   "placement": true
+  },
+  {
+   "name": "sofa",
+   "placement": true
+  },
+  {
+   "name": "coffee table",
+   "placement": true
+  },
+  {
+   "name": "cabinet",
+   "placement": true
+  },
+  {
+   "name": "refrigerator",
+   "placement": false
+  },
+  {
+   "name": "counter",
+   "placement": true
+  },
+  {
+   "name": "sink",
+   "placement": false
+  },
+  {
+   "name": "cooking table",
+   "placement": true
+  },
+  {
+   "name": "dishwasher",
+   "placement": true
+  },
+  {
+   "name": "kitchen trash bin",
+   "placement": false
+  },
+  {
+   "name": "dinner table",
+   "placement": true
+  },
+  {
+   "name": "bedside table",
+   "placement": true
+  },
+  {
+   "name": "coat rack",
+   "placement": false
+  },
+  {
+   "name": "entrance",
+   "placement": false
+  },
+  {
+   "name": "exit",
+   "placement": false
+  }
+ ],
+ "names": [
+  "Adel",
+  "Angel",
+  "Axel",
+  "Charlie",
+  "Jane",
+  "Jules",
+  "Morgan",
+  "Paris",
+  "Robin",
+  "Simone"
+ ],
+ "categories": [
+  {
+   "plural": "fabrics",
+   "singular": "fabric",
+   "default_location": "laundry table",
+   "objects": [
+    "white shirt",
+    "grey shirt",
+    "blue shirt",
+    "black shirt",
+    "hand towel"
+   ]
+  },
+  {
+   "plural": "toys",
+   "singular": "toy",
+   "default_location": "bed",
+   "objects": [
+    "rubiks cube"
+   ]
+  },
+  {
+   "plural": "snacks",
+   "singular": "snack",
+   "default_location": "shelf",
+   "objects": [
+    "pringles",
+    "seaweed"
+   ]
+  },
+  {
+   "plural": "fruits",
+   "singular": "fruit",
+   "default_location": "dinner table",
+   "objects": [
+    "apple",
+    "peach",
+    "mangostane",
+    "lemon",
+    "yellow bellpepper",
+    "red bellpepper"
+   ]
+  },
+  {
+   "plural": "food",
+   "singular": "food",
+   "default_location": "coffee table",
+   "objects": [
+    "instant noodles",
+    "cornflakes"
+   ]
+  },
+  {
+   "plural": "drinks",
+   "singular": "drink",
+   "default_location": "cabinet",
+   "objects": [
+    "coke",
+    "red bull",
+    "milk",
+    "soju",
+    "pepsi"
+   ]
+  },
+  {
+   "plural": "cleaning supplies",
+   "singular": "cleaning supply",
+   "default_location": "cooking table",
+   "objects": [
+    "dishwasher tab",
+    "sponge",
+    "toothpaste"
+   ]
+  },
+  {
+   "plural": "dishes",
+   "singular": "dish",
+   "default_location": "dishwasher",
+   "objects": [
+    "cup",
+    "spoon",
+    "plate",
+    "knife",
+    "fork",
+    "bowl"
+   ]
+  }
+ ]
+}
