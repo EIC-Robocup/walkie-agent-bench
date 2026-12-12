@@ -1,7 +1,7 @@
 # Before you start
 
 This guide takes you through the Walkie Planner Challenge on Kaggle, from never having submitted anything
-to fine-tuning your own language model. You need basic Python and a little experience reading tables with
+to using a language model and designing your own tools. You need basic Python and a little experience reading tables with
 pandas. Nothing has to be installed on your computer.
 
 ## The whole competition on one page
@@ -33,11 +33,11 @@ For example, the command *"bring me a coke from the cabinet"* must be answered w
 | 3 | How is the score computed? | before submitting |
 | 4 | How do I make a first submission? | notebook 01 |
 | 5 | How do I use a language model, on a GPU or OpenRouter? | notebook 02 |
-| 6 | How do I train my own model? | notebook 03 |
+| 6 | How do I train my own model? (optional) | notebook 03, if you have time left |
 | 7 | How do I design my own tools? | notebook 04 |
 | 8 | How do I score higher and fix common problems? | when you get stuck |
 
-Short on time? Chapters 1, 2 and 4 are enough to submit.
+Short on time? Chapters 1, 2 and 4 are enough to submit. Chapter 6 is an extra that you may skip.
 
 ## Get ready before the event
 

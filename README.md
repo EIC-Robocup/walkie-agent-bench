@@ -61,7 +61,7 @@ All of them are open-weight (Apache-2.0). Scores by task and the effect of each 
 | `src/walkie_bench/` | the scorer (`metric.py`), the tools (`tools.py`), backends (`backends.py`), custom tools (`toolbox.py`), pipelines and the data generator |
 | `data/v1/` | train, and test without answers |
 | `arenas/` `phrases/` | the vocabulary of each arena, and the phrase bank of the train split |
-| `notebooks/` | workshop notebooks 01–04; edit them in `notebooks/src/*.py` |
+| `notebooks/` | workshop notebooks 01–04 (03, LoRA fine-tuning, is optional); edit them in `notebooks/src/*.py` |
 | `kaggle/` | the texts of the competition pages and the host guide |
 | `docs/` | [plan rules](docs/PLAN_RULES.md) · [pipelines](docs/PIPELINES.md) · [workshop](docs/WORKSHOP.md) · participant guide as a PDF: [English](docs/guide/walkie-kaggle-guide-en.pdf), [Thai](docs/guide/walkie-kaggle-guide.pdf) |
 | `private/` | the **answers**: on the organisers' machine only, never committed |

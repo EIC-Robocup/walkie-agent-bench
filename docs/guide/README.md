@@ -21,7 +21,7 @@ Change both editions together.
 | 3 | scoring, with a worked example |
 | 4 | first submission (notebook 01) |
 | 5 | language models on a GPU or OpenRouter (notebook 02) |
-| 6 | LoRA fine-tuning (notebook 03) |
+| 6 | LoRA fine-tuning (notebook 03), optional |
 | 7 | designing your own tools (notebook 04) |
 | 8 | improving, troubleshooting, rules |
 
