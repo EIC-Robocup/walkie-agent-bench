@@ -1,5 +1,5 @@
 title        = "Walkie Planner Challenge: Kaggle Participant Guide"
-subtitle     = "Turn spoken-style commands into robot plans: read the task, make a first submission, use a language model on a GPU or through OpenRouter, then fine-tune your own."
+subtitle     = "Turn spoken-style commands into robot plans: read the task, make a first submission, use a language model on a GPU or through OpenRouter, and design your own tools. Fine-tuning is an optional extra."
 running_head = "Walkie Planner Challenge · Participant Guide"
 mark         = "WALKIE-AGENT-BENCH"
 cover_image  = "assets/robocup2027.png"

@@ -1,7 +1,10 @@
-# Fine-tuning your own model
+# Fine-tuning your own model (optional)
 
 Few-shot prompting explains the rules again for every row. This chapter teaches them to the model from the training data instead.
 Follow along in notebook 03, which needs a GPU.
+
+> **Note** This chapter is an extra, and you can skip to chapter 7. You can take part fully and compete for both prizes without it.
+> Read it when you have time and GPU quota left.
 
 ## What LoRA is
 

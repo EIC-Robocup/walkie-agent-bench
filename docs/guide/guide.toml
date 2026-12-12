@@ -1,5 +1,5 @@
 title        = "Walkie Planner Challenge: คู่มือผู้เข้าแข่งบน Kaggle"
-subtitle     = "เปลี่ยนคำสั่งภาษาอังกฤษเป็นแผนของหุ่นยนต์ ตั้งแต่อ่านโจทย์ ส่ง submission แรก ใช้ language model บน GPU หรือ OpenRouter จนถึง fine-tune model ของตัวเอง"
+subtitle     = "เปลี่ยนคำสั่งภาษาอังกฤษเป็นแผนของหุ่นยนต์ ตั้งแต่อ่านโจทย์ ส่ง submission แรก ใช้ language model บน GPU หรือ OpenRouter จนถึงออกแบบเครื่องมือของตัวเอง ส่วน fine-tune ไม่บังคับ"
 running_head = "Walkie Planner Challenge · คู่มือผู้เข้าแข่ง"
 mark         = "WALKIE-AGENT-BENCH"
 cover_image  = "assets/robocup2027.png"
