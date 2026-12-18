@@ -15,8 +15,6 @@ A row is scored in three steps:
 The competition score is the mean row score, from 0 to 1.
 """
 
-from __future__ import annotations
-
 import json
 import re
 import unicodedata
